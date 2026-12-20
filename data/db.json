@@ -1,0 +1,9047 @@
+{
+ "meta": {
+  "seedAt": "2026-12-19T23:54:47.799Z",
+  "version": 3,
+  "runSeq": 13,
+  "orderSeq": 1091,
+  "handoverSeq": 1005,
+  "txSeq": 102,
+  "ticketSeq": 10,
+  "auditSeq": 102,
+  "notifSeq": 100,
+  "waitSeq": 10,
+  "bannerSeq": 10,
+  "couponSeq": 10,
+  "userSeq": 101,
+  "courierSeq": 100,
+  "itemSeq": 2000,
+  "merchantSeq": 100,
+  "zoneSeq": 100,
+  "villageSeq": 100
+ },
+ "zones": [
+  {
+   "id": "zA",
+   "name": {
+    "tr": "Dulovo Merkez",
+    "bg": "Дулово Център",
+    "en": "Dulovo Center"
+   },
+   "fee": 1.49,
+   "minOrder": 5,
+   "etaMin": 25,
+   "mode": "continuous",
+   "serviceDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "color": "#E8590C",
+   "active": true,
+   "capacity": 60,
+   "departures": [],
+   "description": "Sehir merkezi - talebe gore surekli teslimat"
+  },
+  {
+   "id": "zB",
+   "name": {
+    "tr": "Yakın Köyler",
+    "bg": "Близки села",
+    "en": "Nearby Villages"
+   },
+   "fee": 2.49,
+   "minOrder": 8,
+   "etaMin": 60,
+   "mode": "runs",
+   "serviceDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "color": "#2B6B4F",
+   "active": true,
+   "capacity": 18,
+   "departures": [
+    "12:00",
+    "18:30"
+   ],
+   "description": "Tur saatli teslimat - Cerkovna, Vokil, Mejden, Sekulovo, Razdel"
+  },
+  {
+   "id": "zC",
+   "name": {
+    "tr": "Uzak Köyler",
+    "bg": "Далечни села",
+    "en": "Far Villages"
+   },
+   "fee": 3.49,
+   "minOrder": 10,
+   "etaMin": 90,
+   "mode": "runs",
+   "serviceDays": [
+    2,
+    5
+   ],
+   "color": "#7C5CFC",
+   "active": true,
+   "capacity": 14,
+   "departures": [
+    "12:00",
+    "18:30"
+   ],
+   "description": "Haftada 2 gun (Sali, Cuma) tur - Okors, Dolets, Zlatoklas, Cernolik, Poroyno, Skala"
+  }
+ ],
+ "villages": [
+  {
+   "id": "v0",
+   "zoneId": "zA",
+   "name": {
+    "tr": "Dulovo Merkez",
+    "bg": "Дулово",
+    "en": "Dulovo Center"
+   },
+   "x": 50,
+   "y": 50,
+   "active": true,
+   "pickupPoint": null
+  },
+  {
+   "id": "v1",
+   "zoneId": "zB",
+   "name": {
+    "tr": "Çerkovna",
+    "bg": "Черковна",
+    "en": "Cherkovna"
+   },
+   "x": 39,
+   "y": 37,
+   "active": true,
+   "pickupPoint": "Bakkal İvan"
+  },
+  {
+   "id": "v2",
+   "zoneId": "zB",
+   "name": {
+    "tr": "Vokil",
+    "bg": "Вокил",
+    "en": "Vokil"
+   },
+   "x": 63,
+   "y": 39,
+   "active": true,
+   "pickupPoint": null
+  },
+  {
+   "id": "v3",
+   "zoneId": "zB",
+   "name": {
+    "tr": "Mejden",
+    "bg": "Межден",
+    "en": "Mezhden"
+   },
+   "x": 35,
+   "y": 61,
+   "active": true,
+   "pickupPoint": "Kahvehane \"Dostlar\""
+  },
+  {
+   "id": "v4",
+   "zoneId": "zB",
+   "name": {
+    "tr": "Sekulovo",
+    "bg": "Секулово",
+    "en": "Sekulovo"
+   },
+   "x": 65,
+   "y": 62,
+   "active": true,
+   "pickupPoint": null
+  },
+  {
+   "id": "v5",
+   "zoneId": "zB",
+   "name": {
+    "tr": "Razdel",
+    "bg": "Раздел",
+    "en": "Razdel"
+   },
+   "x": 51,
+   "y": 71,
+   "active": true,
+   "pickupPoint": null
+  },
+  {
+   "id": "v6",
+   "zoneId": "zC",
+   "name": {
+    "tr": "Okorş",
+    "bg": "Окорш",
+    "en": "Okorsh"
+   },
+   "x": 21,
+   "y": 24,
+   "active": true,
+   "pickupPoint": "Muhtarlık yanı bakkal"
+  },
+  {
+   "id": "v7",
+   "zoneId": "zC",
+   "name": {
+    "tr": "Dolets",
+    "bg": "Долец",
+    "en": "Dolets"
+   },
+   "x": 79,
+   "y": 22,
+   "active": true,
+   "pickupPoint": null
+  },
+  {
+   "id": "v8",
+   "zoneId": "zC",
+   "name": {
+    "tr": "Zlatoklas",
+    "bg": "Златоклас",
+    "en": "Zlatoklas"
+   },
+   "x": 15,
+   "y": 55,
+   "active": true,
+   "pickupPoint": null
+  },
+  {
+   "id": "v9",
+   "zoneId": "zC",
+   "name": {
+    "tr": "Çernolik",
+    "bg": "Чернолик",
+    "en": "Chernolik"
+   },
+   "x": 81,
+   "y": 73,
+   "active": true,
+   "pickupPoint": null
+  },
+  {
+   "id": "v10",
+   "zoneId": "zC",
+   "name": {
+    "tr": "Poroyno",
+    "bg": "Поройно",
+    "en": "Poroyno"
+   },
+   "x": 25,
+   "y": 81,
+   "active": true,
+   "pickupPoint": null
+  },
+  {
+   "id": "v11",
+   "zoneId": "zC",
+   "name": {
+    "tr": "Skala",
+    "bg": "Скала",
+    "en": "Skala"
+   },
+   "x": 56,
+   "y": 16,
+   "active": true,
+   "pickupPoint": null
+  },
+  {
+   "id": "v12",
+   "zoneId": null,
+   "name": {
+    "tr": "Kozyak",
+    "bg": "Козяк",
+    "en": "Kozyak"
+   },
+   "x": 69,
+   "y": 84,
+   "active": false,
+   "pickupPoint": null
+  },
+  {
+   "id": "v13",
+   "zoneId": null,
+   "name": {
+    "tr": "Sokol",
+    "bg": "Сокол",
+    "en": "Sokol"
+   },
+   "x": 86,
+   "y": 47,
+   "active": false,
+   "pickupPoint": null
+  }
+ ],
+ "merchants": [
+  {
+   "id": "m1",
+   "name": "Dulovo Kebap & Pide",
+   "type": "restaurant",
+   "cuisine": "Kebap & Pide",
+   "emoji": "🥙",
+   "gradient": [
+    "#F97316",
+    "#DC2626"
+   ],
+   "rating": 4.7,
+   "ratingCount": 412,
+   "minOrder": 6,
+   "prepTime": 25,
+   "commissionRate": 12,
+   "status": "active",
+   "openOverride": null,
+   "phone": "+359 86 421 101",
+   "address": "ul. Nezavisimost 14, Dulovo",
+   "villageId": "v0",
+   "x": 49.2,
+   "y": 50.6,
+   "featured": true,
+   "hours": {
+    "open": "10:00",
+    "close": "23:00"
+   },
+   "description": "Odun atesinde Adana kebap, tas firin pide ve lahmacun. Dulovo’nun klasigi.",
+   "tags": [
+    "Kebap",
+    "Pide",
+    "Lahmacun"
+   ],
+   "todayMenu": [
+    "Adana Kebap",
+    "Karışık Pide"
+   ],
+   "owner": "Kadir Öztürk",
+   "loginPhone": "+359864210101",
+   "password": "sofra123",
+   "logo": null,
+   "cover": null,
+   "accountBalance": 0
+  },
+  {
+   "id": "m2",
+   "name": "Sofra Ev Yemekleri",
+   "type": "restaurant",
+   "cuisine": "Ev Yemekleri",
+   "emoji": "🍲",
+   "gradient": [
+    "#2B6B4F",
+    "#0F766E"
+   ],
+   "rating": 4.8,
+   "ratingCount": 287,
+   "minOrder": 5,
+   "prepTime": 20,
+   "commissionRate": 10,
+   "status": "active",
+   "openOverride": null,
+   "phone": "+359 86 421 102",
+   "address": "ul. Vasil Levski 3, Dulovo",
+   "villageId": "v0",
+   "x": 50.8,
+   "y": 49.4,
+   "featured": true,
+   "hours": {
+    "open": "09:00",
+    "close": "21:00"
+   },
+   "description": "Anne eli değmiş günlük taze ev yemekleri, çorbalar ve Bulgar mutfağı klasikleri.",
+   "tags": [
+    "Ev Yemekleri",
+    "Çorba",
+    "Bulgar Mutfağı"
+   ],
+   "todayMenu": [
+    "Tavuk Sote",
+    "Mercimek Çorbası"
+   ],
+   "owner": "Saniye Mehmedova",
+   "loginPhone": "+359864210102",
+   "password": "sofra123",
+   "logo": null,
+   "cover": null,
+   "accountBalance": 0
+  },
+  {
+   "id": "m3",
+   "name": "Bella Pizza",
+   "type": "restaurant",
+   "cuisine": "Pizza",
+   "emoji": "🍕",
+   "gradient": [
+    "#EF4444",
+    "#991B1B"
+   ],
+   "rating": 4.5,
+   "ratingCount": 198,
+   "minOrder": 7,
+   "prepTime": 25,
+   "commissionRate": 12,
+   "status": "active",
+   "openOverride": null,
+   "phone": "+359 86 421 103",
+   "address": "ul. Silistra 27, Dulovo",
+   "villageId": "v0",
+   "x": 51.5,
+   "y": 51.2,
+   "featured": true,
+   "hours": {
+    "open": "11:00",
+    "close": "23:30"
+   },
+   "description": "İnce hamurlu taş fırın pizza, taze malzemelerle her siparişte hazırlanır.",
+   "tags": [
+    "Pizza",
+    "Salata",
+    "İtalyan"
+   ],
+   "todayMenu": [
+    "Karışık Pizza"
+   ],
+   "owner": "Marco Bellini",
+   "loginPhone": "+359864210103",
+   "password": "sofra123",
+   "logo": null,
+   "cover": null,
+   "accountBalance": 27.37
+  },
+  {
+   "id": "m4",
+   "name": "Burger House",
+   "type": "restaurant",
+   "cuisine": "Burger",
+   "emoji": "🍔",
+   "gradient": [
+    "#F59E0B",
+    "#B45309"
+   ],
+   "rating": 4.4,
+   "ratingCount": 156,
+   "minOrder": 6,
+   "prepTime": 18,
+   "commissionRate": 12,
+   "status": "active",
+   "openOverride": null,
+   "phone": "+359 86 421 104",
+   "address": "ul. Hristo Botev 8, Dulovo",
+   "villageId": "v0",
+   "x": 48.4,
+   "y": 48.8,
+   "featured": false,
+   "hours": {
+    "open": "11:00",
+    "close": "00:00"
+   },
+   "description": "El yapımı köfte, çıtır patates ve menü avantajları.",
+   "tags": [
+    "Burger",
+    "Fast Food"
+   ],
+   "todayMenu": [],
+   "owner": "Tolga Erdem",
+   "loginPhone": "+359864210104",
+   "password": "sofra123",
+   "logo": null,
+   "cover": null,
+   "accountBalance": 0
+  },
+  {
+   "id": "m5",
+   "name": "Fırın Zlaten Klas",
+   "type": "bakery",
+   "cuisine": "Fırın",
+   "emoji": "🥖",
+   "gradient": [
+    "#D97706",
+    "#92400E"
+   ],
+   "rating": 4.9,
+   "ratingCount": 320,
+   "minOrder": 3,
+   "prepTime": 10,
+   "commissionRate": 8,
+   "status": "active",
+   "openOverride": null,
+   "phone": "+359 86 421 105",
+   "address": "ul. Nezavisimost 2, Dulovo",
+   "villageId": "v0",
+   "x": 50.2,
+   "y": 50.2,
+   "featured": true,
+   "hours": {
+    "open": "06:30",
+    "close": "20:00"
+   },
+   "description": "Her sabah taze sıcak ekmek, simit, pogaça ve kurabiyeler.",
+   "tags": [
+    "Ekmek",
+    "Simit",
+    "Pogaça"
+   ],
+   "todayMenu": [],
+   "owner": "Ivanka Dimitrova",
+   "loginPhone": "+359864210105",
+   "password": "sofra123",
+   "logo": null,
+   "cover": null,
+   "accountBalance": 0
+  },
+  {
+   "id": "m6",
+   "name": "Sofra Market",
+   "type": "market",
+   "cuisine": "Market",
+   "emoji": "🛒",
+   "gradient": [
+    "#0EA5E9",
+    "#0369A1"
+   ],
+   "rating": 4.6,
+   "ratingCount": 241,
+   "minOrder": 10,
+   "prepTime": 15,
+   "commissionRate": 7,
+   "status": "active",
+   "openOverride": null,
+   "phone": "+359 86 421 106",
+   "address": "ul. Silistra 41, Dulovo",
+   "villageId": "v0",
+   "x": 51,
+   "y": 49.8,
+   "featured": true,
+   "hours": {
+    "open": "08:00",
+    "close": "22:00"
+   },
+   "description": "Temel gıda, süt ürünleri, temizlik ve kahvaltılık her şey tek turda kapınızda.",
+   "tags": [
+    "Market",
+    "Gıda",
+    "Temizlik"
+   ],
+   "todayMenu": [],
+   "owner": "Ahmet Sali",
+   "loginPhone": "+359864210106",
+   "password": "sofra123",
+   "logo": null,
+   "cover": null,
+   "accountBalance": 0
+  },
+  {
+   "id": "m7",
+   "name": "Manav Taze",
+   "type": "greengrocer",
+   "cuisine": "Kasap-Manav",
+   "emoji": "🥬",
+   "gradient": [
+    "#65A30D",
+    "#3F6212"
+   ],
+   "rating": 4.6,
+   "ratingCount": 134,
+   "minOrder": 5,
+   "prepTime": 12,
+   "commissionRate": 8,
+   "status": "active",
+   "openOverride": null,
+   "phone": "+359 86 421 107",
+   "address": "Dulovo Belediye Pazarı, Dulovo",
+   "villageId": "v0",
+   "x": 49.6,
+   "y": 51.4,
+   "featured": false,
+   "hours": {
+    "open": "07:00",
+    "close": "19:00"
+   },
+   "description": "Her gün Dubovo pazarından taze mevsim meyve ve sebzeleri.",
+   "tags": [
+    "Manav",
+    "Meyve",
+    "Sebze"
+   ],
+   "todayMenu": [],
+   "owner": "Mustafa Karim",
+   "loginPhone": "+359864210107",
+   "password": "sofra123",
+   "logo": null,
+   "cover": null,
+   "accountBalance": 0
+  },
+  {
+   "id": "m8",
+   "name": "Eczane Vita",
+   "type": "pharmacy",
+   "cuisine": "Eczane Ürünleri",
+   "emoji": "💊",
+   "gradient": [
+    "#10B981",
+    "#047857"
+   ],
+   "rating": 4.8,
+   "ratingCount": 88,
+   "minOrder": 4,
+   "prepTime": 10,
+   "commissionRate": 6,
+   "status": "active",
+   "openOverride": null,
+   "phone": "+359 86 421 108",
+   "address": "ul. Vasil Levski 19, Dulovo",
+   "villageId": "v0",
+   "x": 50.6,
+   "y": 50.9,
+   "featured": false,
+   "hours": {
+    "open": "08:00",
+    "close": "20:00"
+   },
+   "description": "Reçetesiz sağlık ürünleri: vitaminler, ilk yardım ve bakım ürünleri. İlaç dışı ürünler.",
+   "tags": [
+    "Sağlık",
+    "Vitamin",
+    "Bakım"
+   ],
+   "todayMenu": [],
+   "owner": "Elena Vasileva",
+   "loginPhone": "+359864210108",
+   "password": "sofra123",
+   "logo": null,
+   "cover": null,
+   "accountBalance": 0
+  },
+  {
+   "id": "m9",
+   "name": "Tatlı Diyarı",
+   "type": "restaurant",
+   "cuisine": "Tatlı",
+   "emoji": "🍰",
+   "gradient": [
+    "#EC4899",
+    "#9D174D"
+   ],
+   "rating": 4.8,
+   "ratingCount": 176,
+   "minOrder": 4,
+   "prepTime": 15,
+   "commissionRate": 12,
+   "status": "active",
+   "openOverride": null,
+   "phone": "+359 86 421 109",
+   "address": "ul. Hristo Botev 22, Dulovo",
+   "villageId": "v0",
+   "x": 48.9,
+   "y": 51.7,
+   "featured": true,
+   "hours": {
+    "open": "10:00",
+    "close": "22:30"
+   },
+   "description": "Ev yapımı baklava, sütlü tatlılar ve cheesecake çeşitleri.",
+   "tags": [
+    "Tatlı",
+    "Baklava",
+    "Kahve"
+   ],
+   "todayMenu": [
+    "Fıstıklı Baklava"
+   ],
+   "owner": "Zeynep Kaya",
+   "loginPhone": "+359864210109",
+   "password": "sofra123",
+   "logo": null,
+   "cover": null,
+   "accountBalance": 23.5
+  },
+  {
+   "id": "m10",
+   "name": "Nehir Balıkçısı",
+   "type": "restaurant",
+   "cuisine": "Balık",
+   "emoji": "🐟",
+   "gradient": [
+    "#3B82F6",
+    "#1E3A8A"
+   ],
+   "rating": 4.3,
+   "ratingCount": 41,
+   "minOrder": 10,
+   "prepTime": 30,
+   "commissionRate": 12,
+   "status": "pending",
+   "openOverride": null,
+   "phone": "+359 86 421 110",
+   "address": "Tuna kıyısı, Dulovo",
+   "villageId": "v0",
+   "x": 52,
+   "y": 48,
+   "featured": false,
+   "hours": {
+    "open": "12:00",
+    "close": "22:00"
+   },
+   "description": "Tuna nehrinden günlük taze balık. Başvuru onayı bekliyor.",
+   "tags": [
+    "Balık",
+    "Izgara"
+   ],
+   "todayMenu": [],
+   "owner": "Georgi Stoyanov",
+   "loginPhone": "+359864210110",
+   "password": "sofra123",
+   "logo": null,
+   "cover": null,
+   "accountBalance": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "i1001",
+   "merchantId": "m1",
+   "cat": "Kebaplar",
+   "name": "Adana Kebap",
+   "desc": "Zırhla kıyılmış kuzu eti, közlenmiş biber, pilav ve lavaş ile",
+   "price": 7.9,
+   "emoji": "🍢",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [
+    {
+     "name": "Acılık",
+     "required": true,
+     "multi": false,
+     "choices": [
+      {
+       "name": "Az acı",
+       "price": 0
+      },
+      {
+       "name": "Normal",
+       "price": 0
+      },
+      {
+       "name": "Bol acı",
+       "price": 0
+      }
+     ]
+    },
+    {
+     "name": "Ekstralar",
+     "required": false,
+     "multi": true,
+     "choices": [
+      {
+       "name": "Cheddar",
+       "price": 0.8
+      },
+      {
+       "name": "Soğan",
+       "price": 0
+      },
+      {
+       "name": "Turşu",
+       "price": 0.5
+      }
+     ]
+    }
+   ],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1002",
+   "merchantId": "m1",
+   "cat": "Kebaplar",
+   "name": "Tavuk Şiş",
+   "desc": "Marine tavuk göğsü şiş, pilav ve salata ile",
+   "price": 6.9,
+   "emoji": "🍗",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [
+    {
+     "name": "Acılık",
+     "required": false,
+     "multi": false,
+     "choices": [
+      {
+       "name": "Acısız",
+       "price": 0
+      },
+      {
+       "name": "Acılı",
+       "price": 0
+      }
+     ]
+    }
+   ],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1003",
+   "merchantId": "m1",
+   "cat": "Kebaplar",
+   "name": "Karışık Izgara",
+   "desc": "Adana, tavuk şiş, köfte ve pirzola tabağı",
+   "price": 11.9,
+   "emoji": "🥩",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1004",
+   "merchantId": "m1",
+   "cat": "Pideler",
+   "name": "Karışık Pide",
+   "desc": "Kıyma, kuşbaşı ve sucuk karışımı, kaşarlı",
+   "price": 5.5,
+   "emoji": "🫓",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [
+    {
+     "name": "Boyut",
+     "required": true,
+     "multi": false,
+     "choices": [
+      {
+       "name": "Normal",
+       "price": 0
+      },
+      {
+       "name": "Büyük",
+       "price": 1.5
+      }
+     ]
+    }
+   ],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1005",
+   "merchantId": "m1",
+   "cat": "Pideler",
+   "name": "Kıymalı Pide",
+   "desc": "Taze kıyma, biber, domates, kaşar",
+   "price": 4.9,
+   "emoji": "🫓",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [
+    {
+     "name": "Boyut",
+     "required": true,
+     "multi": false,
+     "choices": [
+      {
+       "name": "Normal",
+       "price": 0
+      },
+      {
+       "name": "Büyük",
+       "price": 1.5
+      }
+     ]
+    }
+   ],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1006",
+   "merchantId": "m1",
+   "cat": "Pideler",
+   "name": "Kuşbaşılı Kaşarlı Pide",
+   "desc": "Dana kuşbaşı, kaşar peyniri",
+   "price": 6.5,
+   "emoji": "🫓",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [
+    {
+     "name": "Boyut",
+     "required": true,
+     "multi": false,
+     "choices": [
+      {
+       "name": "Normal",
+       "price": 0
+      },
+      {
+       "name": "Büyük",
+       "price": 1.5
+      }
+     ]
+    }
+   ],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1007",
+   "merchantId": "m1",
+   "cat": "Lahmacun",
+   "name": "Lahmacun",
+   "desc": "İnce hamur, bol maydanoz ve limon ile",
+   "price": 2.5,
+   "emoji": "🌯",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [
+    {
+     "name": "Acılık",
+     "required": true,
+     "multi": false,
+     "choices": [
+      {
+       "name": "Acısız",
+       "price": 0
+      },
+      {
+       "name": "Acılı",
+       "price": 0
+      }
+     ]
+    },
+    {
+     "name": "Yanında",
+     "required": false,
+     "multi": true,
+     "choices": [
+      {
+       "name": "Limon",
+       "price": 0
+      },
+      {
+       "name": "Turşu",
+       "price": 0.5
+      },
+      {
+       "name": "Roka",
+       "price": 0
+      }
+     ]
+    }
+   ],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1008",
+   "merchantId": "m1",
+   "cat": "İçecekler",
+   "name": "Ayran",
+   "desc": "Ev yapımı buz gibi ayran 300 ml",
+   "price": 1.2,
+   "emoji": "🥛",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1009",
+   "merchantId": "m1",
+   "cat": "İçecekler",
+   "name": "Şalgam",
+   "desc": "Adana usulü acılı şalgam 300 ml",
+   "price": 1.3,
+   "emoji": "🧃",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1010",
+   "merchantId": "m1",
+   "cat": "İçecekler",
+   "name": "Kola 330 ml",
+   "desc": "Soğuk kutu kola",
+   "price": 1.5,
+   "emoji": "🥤",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1011",
+   "merchantId": "m1",
+   "cat": "Tatlılar",
+   "name": "Künefe",
+   "desc": "Bol peynirli, antep fıstıklı sıcak künefe",
+   "price": 4.2,
+   "emoji": "🍮",
+   "image": null,
+   "available": false,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1012",
+   "merchantId": "m2",
+   "cat": "Çorbalar",
+   "name": "Mercimek Çorbası",
+   "desc": "Tereyağlı, limonlu günlük mercimek çorbası",
+   "price": 2.2,
+   "emoji": "🍜",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1013",
+   "merchantId": "m2",
+   "cat": "Çorbalar",
+   "name": "Günün Çorbası",
+   "desc": "Şefin her gün değişen taze çorbası (işkembe, tarhana, domates)",
+   "price": 2.4,
+   "emoji": "🥣",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1014",
+   "merchantId": "m2",
+   "cat": "Ana Yemekler",
+   "name": "Tavuk Sote",
+   "desc": "Sebzeli tavuk sote, tereyağlı pilav ile",
+   "price": 5.9,
+   "emoji": "🍛",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [
+    {
+     "name": "Yanında",
+     "required": false,
+     "multi": false,
+     "choices": [
+      {
+       "name": "Pilav",
+       "price": 0
+      },
+      {
+       "name": "Bulgur pilavı",
+       "price": 0
+      },
+      {
+       "name": "Makarna",
+       "price": 0
+      }
+     ]
+    }
+   ],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1015",
+   "merchantId": "m2",
+   "cat": "Ana Yemekler",
+   "name": "Karnıyarık",
+   "desc": "Fırında patlıcan, kıymalı iç harç, pilav ile",
+   "price": 6.2,
+   "emoji": "🍆",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1016",
+   "merchantId": "m2",
+   "cat": "Ana Yemekler",
+   "name": "Yaprak Sarma",
+   "desc": "Zeytinyağlı ev sarması, yoğurt ile",
+   "price": 5.5,
+   "emoji": "🌯",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1017",
+   "merchantId": "m2",
+   "cat": "Ana Yemekler",
+   "name": "Kavurma",
+   "desc": "Dana kavurma, patates püresi ile",
+   "price": 7.8,
+   "emoji": "🥘",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1018",
+   "merchantId": "m2",
+   "cat": "Yan Ürünler",
+   "name": "Tereyağlı Pilav",
+   "desc": "Tane tane tereyağlı pilav",
+   "price": 2,
+   "emoji": "🍚",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1019",
+   "merchantId": "m2",
+   "cat": "Yan Ürünler",
+   "name": "Cacık",
+   "desc": "Salatalıklı, naneli soğuk cacık",
+   "price": 1.5,
+   "emoji": "🥗",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1020",
+   "merchantId": "m2",
+   "cat": "Menüler",
+   "name": "Günün Menüsü",
+   "desc": "Çorba + ana yemek + pilav + cacık (ekonomik set)",
+   "price": 7.5,
+   "emoji": "🍱",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1021",
+   "merchantId": "m2",
+   "cat": "Tatlılar",
+   "name": "Sütlaç",
+   "desc": "Fırında fındıklı sütlaç",
+   "price": 2.5,
+   "emoji": "🍮",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1022",
+   "merchantId": "m3",
+   "cat": "Pizzalar",
+   "name": "Margarita",
+   "desc": "Domates sosu, bol mozzarella, fesleğen",
+   "price": 5.9,
+   "emoji": "🍕",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [
+    {
+     "name": "Boyut",
+     "required": true,
+     "multi": true,
+     "choices": [
+      {
+       "name": "Küçük",
+       "price": -1
+      },
+      {
+       "name": "Orta",
+       "price": 0
+      },
+      {
+       "name": "Büyük",
+       "price": 2
+      }
+     ]
+    },
+    {
+     "name": "Hamur",
+     "required": true,
+     "multi": false,
+     "choices": [
+      {
+       "name": "İnce",
+       "price": 0
+      },
+      {
+       "name": "Kalın",
+       "price": 0
+      }
+     ]
+    },
+    {
+     "name": "Ekstralar",
+     "required": false,
+     "multi": true,
+     "choices": [
+      {
+       "name": "Ekstra mozzarella",
+       "price": 1
+      },
+      {
+       "name": "Mantar",
+       "price": 0.7
+      },
+      {
+       "name": "Zeytin",
+       "price": 0.6
+      },
+      {
+       "name": "Mısır",
+       "price": 0.5
+      }
+     ]
+    }
+   ],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1023",
+   "merchantId": "m3",
+   "cat": "Pizzalar",
+   "name": "Pepperoni",
+   "desc": "Bol sindirilmiş pepperoni ve mozzarella",
+   "price": 7.5,
+   "emoji": "🍕",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [
+    {
+     "name": "Boyut",
+     "required": true,
+     "multi": false,
+     "choices": [
+      {
+       "name": "Küçük",
+       "price": -1
+      },
+      {
+       "name": "Orta",
+       "price": 0
+      },
+      {
+       "name": "Büyük",
+       "price": 2
+      }
+     ]
+    },
+    {
+     "name": "Hamur",
+     "required": true,
+     "multi": false,
+     "choices": [
+      {
+       "name": "İnce",
+       "price": 0
+      },
+      {
+       "name": "Kalın",
+       "price": 0
+      }
+     ]
+    }
+   ],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1024",
+   "merchantId": "m3",
+   "cat": "Pizzalar",
+   "name": "Karışık Pizza",
+   "desc": "Sucuk, sosis, mantar, biber, mısır, zeytin",
+   "price": 8.2,
+   "emoji": "🍕",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [
+    {
+     "name": "Boyut",
+     "required": true,
+     "multi": false,
+     "choices": [
+      {
+       "name": "Küçük",
+       "price": -1
+      },
+      {
+       "name": "Orta",
+       "price": 0
+      },
+      {
+       "name": "Büyük",
+       "price": 2
+      }
+     ]
+    },
+    {
+     "name": "Hamur",
+     "required": true,
+     "multi": false,
+     "choices": [
+      {
+       "name": "İnce",
+       "price": 0
+      },
+      {
+       "name": "Kalın",
+       "price": 0
+      }
+     ]
+    },
+    {
+     "name": "Ekstralar",
+     "required": false,
+     "multi": true,
+     "choices": [
+      {
+       "name": "Ekstra mozzarella",
+       "price": 1
+      },
+      {
+       "name": "Mantar",
+       "price": 0.7
+      }
+     ]
+    }
+   ],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1025",
+   "merchantId": "m3",
+   "cat": "Pizzalar",
+   "name": "Ton Balıklı Pizza",
+   "desc": "Ton balığı, kırmızı soğan, mısır, zeytin",
+   "price": 8.5,
+   "emoji": "🍕",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [
+    {
+     "name": "Boyut",
+     "required": true,
+     "multi": false,
+     "choices": [
+      {
+       "name": "Küçük",
+       "price": -1
+      },
+      {
+       "name": "Orta",
+       "price": 0
+      },
+      {
+       "name": "Büyük",
+       "price": 2
+      }
+     ]
+    }
+   ],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1026",
+   "merchantId": "m3",
+   "cat": "Pizzalar",
+   "name": "Dört Peynirli",
+   "desc": "Mozzarella, gorgonzola, cheddar, parmesan",
+   "price": 8.9,
+   "emoji": "🧀",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [
+    {
+     "name": "Boyut",
+     "required": true,
+     "multi": false,
+     "choices": [
+      {
+       "name": "Orta",
+       "price": 0
+      },
+      {
+       "name": "Büyük",
+       "price": 2
+      }
+     ]
+    }
+   ],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1027",
+   "merchantId": "m3",
+   "cat": "Salatalar",
+   "name": "Sezar Salata",
+   "desc": "Izgara tavuk, parmesan, kruton, sezar sos",
+   "price": 5.5,
+   "emoji": "🥗",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1028",
+   "merchantId": "m3",
+   "cat": "İçecekler",
+   "name": "Kola 330 ml",
+   "desc": "Soğuk kutu kola",
+   "price": 1.5,
+   "emoji": "🥤",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1029",
+   "merchantId": "m3",
+   "cat": "İçecekler",
+   "name": "Limonata",
+   "desc": "Ev yapımı limonata 400 ml",
+   "price": 2.2,
+   "emoji": "🍋",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1030",
+   "merchantId": "m4",
+   "cat": "Burgerler",
+   "name": "Klasik Burger",
+   "desc": "120g el yapımı köfte, cheddar, turşu, özel sos",
+   "price": 4.5,
+   "emoji": "🍔",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [
+    {
+     "name": "Menü Yap",
+     "required": false,
+     "multi": false,
+     "choices": [
+      {
+       "name": "Sade",
+       "price": 0
+      },
+      {
+       "name": "Menü (patates + içecek)",
+       "price": 2.5
+      }
+     ]
+    },
+    {
+     "name": "Ekstralar",
+     "required": false,
+     "multi": true,
+     "choices": [
+      {
+       "name": "Ekstra cheddar",
+       "price": 0.6
+      },
+      {
+       "name": "Bacon",
+       "price": 1
+      },
+      {
+       "name": "Jalapeno",
+       "price": 0.4
+      }
+     ]
+    }
+   ],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1031",
+   "merchantId": "m4",
+   "cat": "Burgerler",
+   "name": "Double Burger",
+   "desc": "Çift köfte, çift cheddar, karamelize soğan",
+   "price": 6.9,
+   "emoji": "🍔",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [
+    {
+     "name": "Menü Yap",
+     "required": false,
+     "multi": false,
+     "choices": [
+      {
+       "name": "Sade",
+       "price": 0
+      },
+      {
+       "name": "Menü (patates + içecek)",
+       "price": 2.5
+      }
+     ]
+    }
+   ],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1032",
+   "merchantId": "m4",
+   "cat": "Burgerler",
+   "name": "Tavuk Burger",
+   "desc": "Çıtır tavuk fileto, coleslaw, ranch sos",
+   "price": 4.9,
+   "emoji": "🍗",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [
+    {
+     "name": "Menü Yap",
+     "required": false,
+     "multi": false,
+     "choices": [
+      {
+       "name": "Sade",
+       "price": 0
+      },
+      {
+       "name": "Menü (patates + içecek)",
+       "price": 2.5
+      }
+     ]
+    },
+    {
+     "name": "Sos",
+     "required": false,
+     "multi": false,
+     "choices": [
+      {
+       "name": "Ranch",
+       "price": 0
+      },
+      {
+       "name": "Acı",
+       "price": 0
+      },
+      {
+       "name": "Sarımsaklı",
+       "price": 0
+      }
+     ]
+    }
+   ],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1033",
+   "merchantId": "m4",
+   "cat": "Burgerler",
+   "name": "Vejetaryen Burger",
+   "desc": "Nohut köftesi, avokado, cheddar",
+   "price": 4.7,
+   "emoji": "🥬",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1034",
+   "merchantId": "m4",
+   "cat": "Yan Ürünler",
+   "name": "Patates Kızartması",
+   "desc": "Çıtır baharatlı patates",
+   "price": 2,
+   "emoji": "🍟",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [
+    {
+     "name": "Boyut",
+     "required": true,
+     "multi": false,
+     "choices": [
+      {
+       "name": "Orta",
+       "price": 0
+      },
+      {
+       "name": "Büyük",
+       "price": 0.8
+      }
+     ]
+    }
+   ],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1035",
+   "merchantId": "m4",
+   "cat": "Yan Ürünler",
+   "name": "Soğan Halkası",
+   "desc": "8 adet çıtır soğan halkası",
+   "price": 2.3,
+   "emoji": "🧅",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1036",
+   "merchantId": "m4",
+   "cat": "İçecekler",
+   "name": "Soğuk Çay",
+   "desc": "Şeftali 330 ml",
+   "price": 1.3,
+   "emoji": "🧊",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1037",
+   "merchantId": "m5",
+   "cat": "Ekmekler",
+   "name": "Beyaz Ekmek",
+   "desc": "Sabah çıkan taze somun ekmek",
+   "price": 0.9,
+   "emoji": "🍞",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1038",
+   "merchantId": "m5",
+   "cat": "Ekmekler",
+   "name": "Tam Buğday Ekmeği",
+   "desc": "Kepekli, katkısız günlük ekmek",
+   "price": 1.3,
+   "emoji": "🍞",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1039",
+   "merchantId": "m5",
+   "cat": "Ekmekler",
+   "name": "Köy Ekmeği",
+   "desc": "Taş fırında pişmiş geleneksel ekmek",
+   "price": 1.6,
+   "emoji": "🥖",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1040",
+   "merchantId": "m5",
+   "cat": "Simit & Pogaça",
+   "name": "Sade Simit",
+   "desc": "Susamlı çıtır simit",
+   "price": 0.6,
+   "emoji": "🥨",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1041",
+   "merchantId": "m5",
+   "cat": "Simit & Pogaça",
+   "name": "Peynirli Pogaça",
+   "desc": "Beyaz peynirli yumuşak pogaça",
+   "price": 1.2,
+   "emoji": "🥐",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1042",
+   "merchantId": "m5",
+   "cat": "Simit & Pogaça",
+   "name": "Zeytinli Pogaça",
+   "desc": "Yeşil zeytinli pogaça",
+   "price": 1.2,
+   "emoji": "🥐",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1043",
+   "merchantId": "m5",
+   "cat": "Simit & Pogaça",
+   "name": "Ayçöreği",
+   "desc": "Tereyağlı ayçöreği",
+   "price": 1.1,
+   "emoji": "🥮",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1044",
+   "merchantId": "m5",
+   "cat": "Tatlılar",
+   "name": "Un Kurabiyesi",
+   "desc": "Ağızda dağılan 200g kurabiye",
+   "price": 1.8,
+   "emoji": "🍪",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1045",
+   "merchantId": "m6",
+   "cat": "Süt Ürünleri",
+   "name": "Süt 1 L",
+   "desc": "Tam yağlı UHT süt",
+   "price": 1.3,
+   "emoji": "🥛",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1046",
+   "merchantId": "m6",
+   "cat": "Süt Ürünleri",
+   "name": "Yumurta 10’lu",
+   "desc": "Çiftlik yumurtası",
+   "price": 2.4,
+   "emoji": "🥚",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1047",
+   "merchantId": "m6",
+   "cat": "Süt Ürünleri",
+   "name": "Beyaz Peynir 400 g",
+   "desc": "İnek sütü beyaz peynir",
+   "price": 4.2,
+   "emoji": "🧀",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1048",
+   "merchantId": "m6",
+   "cat": "Süt Ürünleri",
+   "name": "Yoğurt 1 kg",
+   "desc": "Süzme kıvamında yoğurt",
+   "price": 2.6,
+   "emoji": "🍶",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1049",
+   "merchantId": "m6",
+   "cat": "Sebze & Meyve",
+   "name": "Domates 1 kg",
+   "desc": "Taze salatalık domates",
+   "price": 2.1,
+   "emoji": "🍅",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1050",
+   "merchantId": "m6",
+   "cat": "Sebze & Meyve",
+   "name": "Salatalık 1 kg",
+   "desc": "Taze salatalık",
+   "price": 1.4,
+   "emoji": "🥒",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1051",
+   "merchantId": "m6",
+   "cat": "Sebze & Meyve",
+   "name": "Muz 1 kg",
+   "desc": "İthal muz",
+   "price": 1.9,
+   "emoji": "🍌",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1052",
+   "merchantId": "m6",
+   "cat": "Temel Gıda",
+   "name": "Ayçiçek Yağı 1 L",
+   "desc": "Rafine ayçiçek yağı",
+   "price": 2.9,
+   "emoji": "🛢️",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1053",
+   "merchantId": "m6",
+   "cat": "Temel Gıda",
+   "name": "Makarna 500 g",
+   "desc": "Burgu makarna",
+   "price": 0.95,
+   "emoji": "🍝",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1054",
+   "merchantId": "m6",
+   "cat": "Temel Gıda",
+   "name": "Toz Şeker 1 kg",
+   "desc": "Kristal şeker",
+   "price": 1.2,
+   "emoji": "🧂",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1055",
+   "merchantId": "m6",
+   "cat": "Temel Gıda",
+   "name": "Un 1 kg",
+   "desc": "Buğday unu",
+   "price": 0.8,
+   "emoji": "🌾",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1056",
+   "merchantId": "m6",
+   "cat": "İçecek",
+   "name": "Su 5 L",
+   "desc": "İçme suyu bidonu",
+   "price": 1.2,
+   "emoji": "💧",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1057",
+   "merchantId": "m7",
+   "cat": "Meyveler",
+   "name": "Elma 1 kg",
+   "desc": "Golden elma",
+   "price": 1.4,
+   "emoji": "🍎",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1058",
+   "merchantId": "m7",
+   "cat": "Meyveler",
+   "name": "Portakal 1 kg",
+   "desc": "Tatlı portakal",
+   "price": 1.7,
+   "emoji": "🍊",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1059",
+   "merchantId": "m7",
+   "cat": "Meyveler",
+   "name": "Çilek 500 g",
+   "desc": "Mevsim çileği",
+   "price": 2.8,
+   "emoji": "🍓",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1060",
+   "merchantId": "m7",
+   "cat": "Meyveler",
+   "name": "Avokado",
+   "desc": "Olgunlaşmış avokado (adet)",
+   "price": 1.5,
+   "emoji": "🥑",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1061",
+   "merchantId": "m7",
+   "cat": "Sebzeler",
+   "name": "Patates 1 kg",
+   "desc": "Yıkanmış patates",
+   "price": 0.9,
+   "emoji": "🥔",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1062",
+   "merchantId": "m7",
+   "cat": "Sebzeler",
+   "name": "Soğan 1 kg",
+   "desc": "Kuru soğan",
+   "price": 0.8,
+   "emoji": "🧅",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1063",
+   "merchantId": "m7",
+   "cat": "Sebzeler",
+   "name": "Sivri Biber 1 kg",
+   "desc": "Taze biber",
+   "price": 2.5,
+   "emoji": "🌶️",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1064",
+   "merchantId": "m7",
+   "cat": "Sebzeler",
+   "name": "Marul",
+   "desc": "Göbek marul (adet)",
+   "price": 1.1,
+   "emoji": "🥬",
+   "image": null,
+   "available": false,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1065",
+   "merchantId": "m8",
+   "cat": "Ağrı Kesici",
+   "name": "Parasetamol 500 mg",
+   "desc": "20 tablet - reçetesiz",
+   "price": 2.5,
+   "emoji": "💊",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1066",
+   "merchantId": "m8",
+   "cat": "Vitamin",
+   "name": "Vitamin C 1000 mg",
+   "desc": "30 efervesan tablet - portakal",
+   "price": 5.9,
+   "emoji": "🍊",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1067",
+   "merchantId": "m8",
+   "cat": "Vitamin",
+   "name": "D Vitamini 1000 IU",
+   "desc": "60 yumuşak kapsül",
+   "price": 6.4,
+   "emoji": "☀️",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1068",
+   "merchantId": "m8",
+   "cat": "Boğaz & Soğuk Algınlığı",
+   "name": "Boğaz Pastili",
+   "desc": "Bal-limonlu 24 adet",
+   "price": 2.2,
+   "emoji": "🍬",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1069",
+   "merchantId": "m8",
+   "cat": "Alerji",
+   "name": "Alerji İlacı 10 tablet",
+   "desc": "24 saat etkili",
+   "price": 4.5,
+   "emoji": "🤧",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1070",
+   "merchantId": "m8",
+   "cat": "Bakım",
+   "name": "Güneş Kremi SPF 50",
+   "desc": "50 ml - cilt bakımı",
+   "price": 9.9,
+   "emoji": "🧴",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1071",
+   "merchantId": "m8",
+   "cat": "İlk Yardım",
+   "name": "Yara Bandı 20’li",
+   "desc": "Su geçirmez",
+   "price": 1.8,
+   "emoji": "🩹",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1072",
+   "merchantId": "m8",
+   "cat": "Hijyen",
+   "name": "El Dezenfektanı 100 ml",
+   "desc": "%70 alkol",
+   "price": 2.4,
+   "emoji": "🧼",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1073",
+   "merchantId": "m9",
+   "cat": "Baklava",
+   "name": "Fıstıklı Baklava 250 g",
+   "desc": "Antep fıstıklı, günlük taze",
+   "price": 5.9,
+   "emoji": "🥮",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [
+    {
+     "name": "Miktar",
+     "required": true,
+     "multi": false,
+     "choices": [
+      {
+       "name": "250 g",
+       "price": 0
+      },
+      {
+       "name": "500 g",
+       "price": 5.2
+      },
+      {
+       "name": "1 kg",
+       "price": 10.5
+      }
+     ]
+    }
+   ],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1074",
+   "merchantId": "m9",
+   "cat": "Baklava",
+   "name": "Kadayıflı Baklava 250 g",
+   "desc": "Kaymaklı kadayıf sarma",
+   "price": 5.5,
+   "emoji": "🍯",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1075",
+   "merchantId": "m9",
+   "cat": "Sütlü Tatlılar",
+   "name": "Sütlaç",
+   "desc": "Fırında fındıklı sütlaç",
+   "price": 2.8,
+   "emoji": "🍮",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1076",
+   "merchantId": "m9",
+   "cat": "Sütlü Tatlılar",
+   "name": "Kazandibi",
+   "desc": "Karamelli kazandibi",
+   "price": 3.2,
+   "emoji": "🍮",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1077",
+   "merchantId": "m9",
+   "cat": "Sütlü Tatlılar",
+   "name": "Trileçe",
+   "desc": "Üç sütlü, karamel soslu",
+   "price": 3.5,
+   "emoji": "🍰",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1078",
+   "merchantId": "m9",
+   "cat": "Özel",
+   "name": "San Sebastian Cheesecake",
+   "desc": "Dilim - akışkan merkez",
+   "price": 4.5,
+   "emoji": "🍰",
+   "image": null,
+   "available": true,
+   "popular": true,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1079",
+   "merchantId": "m9",
+   "cat": "Özel",
+   "name": "Profiterol",
+   "desc": "Bol çikolatalı, 6 adet",
+   "price": 3.9,
+   "emoji": "🍫",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  },
+  {
+   "id": "i1080",
+   "merchantId": "m9",
+   "cat": "İçecekler",
+   "name": "Türk Kahvesi",
+   "desc": "Orta şekerli, lokum ile",
+   "price": 1.5,
+   "emoji": "☕",
+   "image": null,
+   "available": true,
+   "popular": false,
+   "allergens": [],
+   "options": [],
+   "soldOutUntil": null
+  }
+ ],
+ "users": [
+  {
+   "id": "u1",
+   "name": "Ayşe Demir",
+   "phone": "+359885550101",
+   "email": "ayse@example.bg",
+   "lang": "tr",
+   "points": 120,
+   "createdAt": "2026-11-09T23:54:47.799Z",
+   "blocked": false,
+   "totalSpent": 186.4,
+   "addresses": [
+    {
+     "id": "a1",
+     "label": "Ev",
+     "villageId": "v0",
+     "zoneId": "zA",
+     "text": "ul. Nezavisimost 21, kat 2, daire 5",
+     "note": "Marketin karşısı, yeşil kapı",
+     "x": 50,
+     "y": 50,
+     "isDefault": true
+    },
+    {
+     "id": "a2",
+     "label": "İş",
+     "villageId": "v0",
+     "zoneId": "zA",
+     "text": "ul. Silistra 4, Dulovo Belediyesi yanı",
+     "note": "",
+     "x": 50,
+     "y": 50,
+     "isDefault": false
+    }
+   ],
+   "favorites": [
+    "m1",
+    "m9"
+   ],
+   "coupons": [
+    "SEPET10"
+   ],
+   "notes": "Kapı zilini çalmasın, arayın.",
+   "lastOrderAt": "2026-12-19T23:52:47.799Z"
+  },
+  {
+   "id": "u2",
+   "name": "Mehmet Ali",
+   "phone": "+359885550102",
+   "email": "",
+   "lang": "tr",
+   "points": 45,
+   "createdAt": "2026-11-27T23:54:47.799Z",
+   "blocked": false,
+   "totalSpent": 92.1,
+   "addresses": [
+    {
+     "id": "a3",
+     "label": "Ev",
+     "villageId": "v1",
+     "zoneId": "zB",
+     "text": "Çerkovna köyü, merkez cadde 8",
+     "note": "Camiden sonra ikinci sokak, mavi kapı",
+     "x": 39,
+     "y": 37,
+     "isDefault": true
+    }
+   ],
+   "favorites": [
+    "m2",
+    "m5"
+   ],
+   "coupons": [],
+   "notes": "",
+   "lastOrderAt": "2026-12-19T21:01:59.799Z"
+  },
+  {
+   "id": "u3",
+   "name": "Elena Petrova",
+   "phone": "+359885550103",
+   "email": "elena@example.bg",
+   "lang": "bg",
+   "points": 230,
+   "createdAt": "2026-10-15T23:54:47.799Z",
+   "blocked": false,
+   "totalSpent": 241.7,
+   "addresses": [
+    {
+     "id": "a4",
+     "label": "Ev",
+     "villageId": "v0",
+     "zoneId": "zA",
+     "text": "ul. Hristo Botev 12",
+     "note": "Üçüncü kat, zil çalışmıyor",
+     "x": 50,
+     "y": 50,
+     "isDefault": true
+    }
+   ],
+   "favorites": [
+    "m3",
+    "m5"
+   ],
+   "coupons": [
+    "UCRETSIZTESLIM"
+   ],
+   "notes": "",
+   "lastOrderAt": "2026-12-19T16:42:47.799Z"
+  },
+  {
+   "id": "u4",
+   "name": "Hasan Yılmaz",
+   "phone": "+359885550104",
+   "email": "",
+   "lang": "tr",
+   "points": 12,
+   "createdAt": "2026-12-07T23:54:47.799Z",
+   "blocked": false,
+   "totalSpent": 37.6,
+   "addresses": [
+    {
+     "id": "a5",
+     "label": "Ev",
+     "villageId": "v6",
+     "zoneId": "zC",
+     "text": "Okorş köyü, okul sokak 3",
+     "note": "Muhtarlığın arkası, kırmızı çatı",
+     "x": 21,
+     "y": 24,
+     "isDefault": true
+    }
+   ],
+   "favorites": [
+    "m1"
+   ],
+   "coupons": [],
+   "notes": "Teslimatta arayın.",
+   "lastOrderAt": "2026-12-19T19:06:47.799Z"
+  },
+  {
+   "id": "u5",
+   "name": "Fatma Kaya",
+   "phone": "+359885550105",
+   "email": "",
+   "lang": "tr",
+   "points": 80,
+   "createdAt": "2026-11-19T23:54:47.799Z",
+   "blocked": false,
+   "totalSpent": 112.3,
+   "addresses": [
+    {
+     "id": "a6",
+     "label": "Ev",
+     "villageId": "v2",
+     "zoneId": "zB",
+     "text": "Vokil köyü, 15 numara",
+     "note": "Bakkalın yanındaki ev",
+     "x": 63,
+     "y": 39,
+     "isDefault": true
+    }
+   ],
+   "favorites": [
+    "m6",
+    "m2"
+   ],
+   "coupons": [
+    "SEPET10"
+   ],
+   "notes": "",
+   "lastOrderAt": "2026-12-19T17:54:47.799Z"
+  },
+  {
+   "id": "u6",
+   "name": "İbrahim Çelik",
+   "phone": "+359885550106",
+   "email": "",
+   "lang": "tr",
+   "points": 0,
+   "createdAt": "2026-12-18T23:54:47.799Z",
+   "blocked": false,
+   "totalSpent": 0,
+   "addresses": [
+    {
+     "id": "a7",
+     "label": "Ev",
+     "villageId": "v4",
+     "zoneId": "zB",
+     "text": "Sekulovo köyü, çeşme mevkii 2",
+     "note": "Köy çeşmesinden sağa dönün",
+     "x": 65,
+     "y": 62,
+     "isDefault": true
+    }
+   ],
+   "favorites": [],
+   "coupons": [
+    "HOSGELDIN"
+   ],
+   "notes": "",
+   "lastOrderAt": null
+  },
+  {
+   "id": "u101",
+   "name": "Yeni Müşteri",
+   "phone": "+359893928981",
+   "email": "",
+   "lang": "bg",
+   "points": 0,
+   "createdAt": "2026-12-20T07:05:48.243Z",
+   "blocked": false,
+   "totalSpent": 0,
+   "addresses": [
+    {
+     "id": "amxvi6dmn25",
+     "label": "Ev",
+     "villageId": "v0",
+     "zoneId": "zA",
+     "text": "İska nomer 5",
+     "note": "",
+     "x": 50,
+     "y": 50,
+     "isDefault": true
+    },
+    {
+     "id": "amxvi6hjw36",
+     "label": "Ev",
+     "villageId": "v1",
+     "zoneId": "zB",
+     "text": "İska nomer 5",
+     "note": "",
+     "x": 39,
+     "y": 37
+    }
+   ],
+   "favorites": [],
+   "coupons": [
+    "HOSGELDIN"
+   ],
+   "notes": "",
+   "lastOrderAt": "2026-12-20T07:07:15.130Z"
+  }
+ ],
+ "couriers": [
+  {
+   "id": "c1",
+   "name": "Emre Yılmaz",
+   "phone": "+359887770101",
+   "password": "sofra123",
+   "vehicle": "Motosiklet",
+   "status": "online",
+   "shift": true,
+   "rating": 4.9,
+   "deliveries": 342,
+   "cashBalance": 11.4,
+   "earningsToday": 31.5,
+   "x": 21.5,
+   "y": 25.5,
+   "hue": 22,
+   "zoneIds": [
+    "zA",
+    "zB",
+    "zC"
+   ],
+   "contract": "Tam zamanlı",
+   "docsOk": true,
+   "onTimeRate": 97,
+   "avgMinutes": 24,
+   "note": ""
+  },
+  {
+   "id": "c2",
+   "name": "Dimitar Petrov",
+   "phone": "+359887770102",
+   "password": "sofra123",
+   "vehicle": "Otomobil",
+   "status": "online",
+   "shift": true,
+   "rating": 4.8,
+   "deliveries": 268,
+   "cashBalance": 36.4,
+   "earningsToday": 22,
+   "x": 47,
+   "y": 45,
+   "hue": 200,
+   "zoneIds": [
+    "zA",
+    "zB",
+    "zC"
+   ],
+   "contract": "Tam zamanlı",
+   "docsOk": true,
+   "onTimeRate": 95,
+   "avgMinutes": 27,
+   "note": ""
+  },
+  {
+   "id": "c3",
+   "name": "Ayşe Kaya",
+   "phone": "+359887770103",
+   "password": "sofra123",
+   "vehicle": "Motosiklet",
+   "status": "busy",
+   "shift": true,
+   "rating": 4.7,
+   "deliveries": 190,
+   "cashBalance": 18.9,
+   "earningsToday": 19.5,
+   "x": 58.5,
+   "y": 52.5,
+   "hue": 330,
+   "zoneIds": [
+    "zA",
+    "zB"
+   ],
+   "contract": "Yarı zamanlı",
+   "docsOk": true,
+   "onTimeRate": 93,
+   "avgMinutes": 29,
+   "note": ""
+  },
+  {
+   "id": "c4",
+   "name": "Nikolay Ivanov",
+   "phone": "+359887770104",
+   "password": "sofra123",
+   "vehicle": "Otomobil",
+   "status": "offline",
+   "shift": false,
+   "rating": 4.6,
+   "deliveries": 120,
+   "cashBalance": 0,
+   "earningsToday": 0,
+   "x": 50,
+   "y": 50,
+   "hue": 260,
+   "zoneIds": [
+    "zA",
+    "zB",
+    "zC"
+   ],
+   "contract": "Serbest çalışan",
+   "docsOk": false,
+   "onTimeRate": 91,
+   "avgMinutes": 31,
+   "note": "Ehliyet belgesi yenileniyor."
+  }
+ ],
+ "coupons": [
+  {
+   "code": "HOSGELDIN",
+   "type": "percent",
+   "value": 20,
+   "maxDiscount": 4,
+   "minOrder": 8,
+   "title": {
+    "tr": "İlk siparişine %20 indirim",
+    "bg": "20% отстъпка за първата ти поръчка",
+    "en": "20% off your first order"
+   },
+   "desc": {
+    "tr": "En fazla 4 € indirim - Min. sepet 8 € - Yeni müşterilere özel",
+    "bg": "До 4 € отстъпка - Мин. 8 € - Само за нови клиенти",
+    "en": "Up to €4 off - Min. order €8 - New customers only"
+   },
+   "badge": {
+    "tr": "Yeni müşteri",
+    "bg": "Нов клиент",
+    "en": "New customer"
+   },
+   "newOnly": true,
+   "active": true,
+   "expiresAt": "2027-01-18T23:54:47.799Z",
+   "usageLimit": 500,
+   "used": 36,
+   "perUser": 1,
+   "funding": "platform",
+   "zoneIds": null,
+   "merchantIds": null,
+   "createdAt": "2026-11-04T23:54:47.799Z"
+  },
+  {
+   "code": "SEPET10",
+   "type": "fixed",
+   "value": 2,
+   "maxDiscount": null,
+   "minOrder": 20,
+   "title": {
+    "tr": "20 € üzeri siparişe 2 € indirim",
+    "bg": "2 € отстъпка при поръчка над 20 €",
+    "en": "€2 off orders over €20"
+   },
+   "desc": {
+    "tr": "Min. sepet 20 € - Tüm işletmelerde geçerli",
+    "bg": "Мин. 20 € - Валидна за всички обекти",
+    "en": "Min. order €20 - Valid at all stores"
+   },
+   "badge": {
+    "tr": "Popüler",
+    "bg": "Популярна",
+    "en": "Popular"
+   },
+   "newOnly": false,
+   "active": true,
+   "expiresAt": "2027-02-02T23:54:47.799Z",
+   "usageLimit": 1000,
+   "used": 214,
+   "perUser": 3,
+   "funding": "platform",
+   "zoneIds": null,
+   "merchantIds": null,
+   "createdAt": "2026-11-19T23:54:47.799Z"
+  },
+  {
+   "code": "SEPET25",
+   "type": "fixed",
+   "value": 5,
+   "maxDiscount": null,
+   "minOrder": 35,
+   "title": {
+    "tr": "35 € üzeri siparişe 5 € indirim",
+    "bg": "5 € отстъпка при поръчка над 35 €",
+    "en": "€5 off orders over €35"
+   },
+   "desc": {
+    "tr": "Min. sepet 35 € - Tüm işletmelerde geçerli",
+    "bg": "Мин. 35 € - Валидна за всички обекти",
+    "en": "Min. order €35 - Valid at all stores"
+   },
+   "badge": {
+    "tr": "Kademeli",
+    "bg": "Степени",
+    "en": "Tiered"
+   },
+   "newOnly": false,
+   "active": true,
+   "expiresAt": "2027-02-02T23:54:47.799Z",
+   "usageLimit": 500,
+   "used": 58,
+   "perUser": 2,
+   "funding": "platform",
+   "zoneIds": null,
+   "merchantIds": null,
+   "createdAt": "2026-11-19T23:54:47.799Z"
+  },
+  {
+   "code": "UCRETSIZTESLIM",
+   "type": "freeDelivery",
+   "value": 0,
+   "maxDiscount": null,
+   "minOrder": 15,
+   "title": {
+    "tr": "15 € üzeri ücretsiz teslimat",
+    "bg": "Безплатна доставка над 15 €",
+    "en": "Free delivery over €15"
+   },
+   "desc": {
+    "tr": "Min. sepet 15 € - Tüm bölgelerde",
+    "bg": "Мин. 15 € - За всички зони",
+    "en": "Min. order €15 - All zones"
+   },
+   "badge": {
+    "tr": "Ücretsiz teslimat",
+    "bg": "Безплатна доставка",
+    "en": "Free delivery"
+   },
+   "newOnly": false,
+   "active": true,
+   "expiresAt": "2027-01-08T23:54:47.799Z",
+   "usageLimit": 1000,
+   "used": 91,
+   "perUser": 4,
+   "funding": "platform",
+   "zoneIds": null,
+   "merchantIds": null,
+   "createdAt": "2026-12-04T23:54:47.799Z"
+  },
+  {
+   "code": "KOYGUNU",
+   "type": "freeDelivery",
+   "value": 0,
+   "maxDiscount": null,
+   "minOrder": 8,
+   "title": {
+    "tr": "Salı Çerkovna Günü - ücretsiz teslimat",
+    "bg": "Вторник Черковна - безплатна доставка",
+    "en": "Cherkovna Tuesday - free delivery"
+   },
+   "desc": {
+    "tr": "Sadece Salı günleri Çerkovna köyüne - Min. sepet 8 €",
+    "bg": "Само вторник за Черковна - Мин. 8 €",
+    "en": "Tuesdays only to Cherkovna - Min. €8"
+   },
+   "badge": {
+    "tr": "Köy Günü",
+    "bg": "Ден на селото",
+    "en": "Village Day"
+   },
+   "newOnly": false,
+   "active": true,
+   "expiresAt": "2027-02-17T23:54:47.799Z",
+   "usageLimit": 300,
+   "used": 23,
+   "perUser": 10,
+   "funding": "platform",
+   "zoneIds": [
+    "zB"
+   ],
+   "villageIds": [
+    "v1"
+   ],
+   "days": [
+    2
+   ],
+   "merchantIds": null,
+   "createdAt": "2026-12-09T23:54:47.799Z"
+  },
+  {
+   "code": "JOKER15",
+   "type": "percent",
+   "value": 15,
+   "maxDiscount": 3,
+   "minOrder": 10,
+   "title": {
+    "tr": "Joker: Bella Pizza’da %15",
+    "bg": "Джокер: 15% в Bella Pizza",
+    "en": "Joker: 15% off at Bella Pizza"
+   },
+   "desc": {
+    "tr": "Sadece bugün - Min. sepet 10 € - En fazla 3 € indirim",
+    "bg": "Само днес - Мин. 10 € - До 3 € отстъпка",
+    "en": "Today only - Min. €10 - Up to €3 off"
+   },
+   "badge": {
+    "tr": "Joker",
+    "bg": "Джокер",
+    "en": "Joker"
+   },
+   "newOnly": false,
+   "active": true,
+   "expiresAt": "2026-12-20T02:54:47.799Z",
+   "usageLimit": 100,
+   "used": 13,
+   "perUser": 1,
+   "funding": "merchant",
+   "zoneIds": null,
+   "merchantIds": [
+    "m3"
+   ],
+   "createdAt": "2026-12-19T23:54:47.799Z"
+  }
+ ],
+ "runs": [
+  {
+   "id": "r1",
+   "date": "2026-12-19",
+   "zoneId": "zB",
+   "departTime": "12:00",
+   "cutoffTime": "10:30",
+   "status": "done",
+   "courierId": null,
+   "orderIds": [
+    "o1059"
+   ],
+   "capacity": 18,
+   "note": ""
+  },
+  {
+   "id": "r2",
+   "date": "2026-12-19",
+   "zoneId": "zB",
+   "departTime": "18:30",
+   "cutoffTime": "17:00",
+   "status": "done",
+   "courierId": null,
+   "orderIds": [
+    "o1061",
+    "o1062"
+   ],
+   "capacity": 18,
+   "note": ""
+  },
+  {
+   "id": "r3",
+   "date": "2026-12-20",
+   "zoneId": "zB",
+   "departTime": "12:00",
+   "cutoffTime": "10:30",
+   "status": "done",
+   "courierId": "c1",
+   "orderIds": [
+    "o1047",
+    "o1050",
+    "o1051",
+    "o1055"
+   ],
+   "capacity": 18,
+   "note": ""
+  },
+  {
+   "id": "r4",
+   "date": "2026-12-20",
+   "zoneId": "zB",
+   "departTime": "18:30",
+   "cutoffTime": "17:00",
+   "status": "active",
+   "courierId": "c2",
+   "orderIds": [
+    "o1042",
+    "o1045",
+    "o1046",
+    "o1091"
+   ],
+   "capacity": 18,
+   "note": ""
+  },
+  {
+   "id": "r5",
+   "date": "2026-12-21",
+   "zoneId": "zB",
+   "departTime": "12:00",
+   "cutoffTime": "10:30",
+   "status": "planned",
+   "courierId": null,
+   "orderIds": [],
+   "capacity": 18,
+   "note": ""
+  },
+  {
+   "id": "r6",
+   "date": "2026-12-21",
+   "zoneId": "zB",
+   "departTime": "18:30",
+   "cutoffTime": "17:00",
+   "status": "planned",
+   "courierId": null,
+   "orderIds": [],
+   "capacity": 18,
+   "note": ""
+  },
+  {
+   "id": "r7",
+   "date": "2026-12-22",
+   "zoneId": "zB",
+   "departTime": "12:00",
+   "cutoffTime": "10:30",
+   "status": "planned",
+   "courierId": null,
+   "orderIds": [],
+   "capacity": 18,
+   "note": ""
+  },
+  {
+   "id": "r8",
+   "date": "2026-12-22",
+   "zoneId": "zB",
+   "departTime": "18:30",
+   "cutoffTime": "17:00",
+   "status": "planned",
+   "courierId": null,
+   "orderIds": [],
+   "capacity": 18,
+   "note": ""
+  },
+  {
+   "id": "r9",
+   "date": "2026-12-22",
+   "zoneId": "zC",
+   "departTime": "12:00",
+   "cutoffTime": "10:30",
+   "status": "planned",
+   "courierId": null,
+   "orderIds": [],
+   "capacity": 14,
+   "note": ""
+  },
+  {
+   "id": "r10",
+   "date": "2026-12-22",
+   "zoneId": "zC",
+   "departTime": "18:30",
+   "cutoffTime": "17:00",
+   "status": "planned",
+   "courierId": null,
+   "orderIds": [],
+   "capacity": 14,
+   "note": ""
+  },
+  {
+   "id": "r12",
+   "date": "2026-12-23",
+   "zoneId": "zB",
+   "departTime": "12:00",
+   "cutoffTime": "10:30",
+   "status": "planned",
+   "courierId": null,
+   "orderIds": [],
+   "capacity": 18,
+   "note": ""
+  },
+  {
+   "id": "r13",
+   "date": "2026-12-23",
+   "zoneId": "zB",
+   "departTime": "18:30",
+   "cutoffTime": "17:00",
+   "status": "planned",
+   "courierId": null,
+   "orderIds": [],
+   "capacity": 18,
+   "note": ""
+  }
+ ],
+ "orders": [
+  {
+   "id": "o1041",
+   "no": "SF-1041",
+   "userId": "u1",
+   "userName": "Ayşe Demir",
+   "userPhone": "+359885550101",
+   "merchantId": "m1",
+   "merchantName": "Dulovo Kebap & Pide",
+   "merchantEmoji": "🥙",
+   "items": [
+    {
+     "itemId": "i1001",
+     "name": "Adana Kebap",
+     "emoji": "🍢",
+     "qty": 1,
+     "unitPrice": 8.7,
+     "price": 8.7,
+     "options": [
+      {
+       "group": "Acılık",
+       "name": "Normal",
+       "price": 0
+      },
+      {
+       "group": "Ekstralar",
+       "name": "Cheddar",
+       "price": 0.8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "itemId": "i1007",
+     "name": "Lahmacun",
+     "emoji": "🌯",
+     "qty": 2,
+     "unitPrice": 2.5,
+     "price": 5,
+     "options": [
+      {
+       "group": "Acılık",
+       "name": "Acılı",
+       "price": 0
+      }
+     ],
+     "note": ""
+    },
+    {
+     "itemId": "i1008",
+     "name": "Ayran",
+     "emoji": "🥛",
+     "qty": 1,
+     "unitPrice": 1.2,
+     "price": 1.2,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 14.9,
+   "deliveryFee": 1.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 16.39,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "pending",
+   "changeFor": "20",
+   "status": "new",
+   "villageId": "v0",
+   "zoneId": "zA",
+   "address": {
+    "villageId": "v0",
+    "text": "ul. Nezavisimost 21, kat 2, daire 5",
+    "note": "Marketin karşısı, yeşil kapı",
+    "x": 50,
+    "y": 50,
+    "label": "Ev"
+   },
+   "note": "Lahmacunlar bol maydanozlu olsun.",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": null,
+   "deliveryCode": "9679",
+   "etaMin": 25,
+   "createdAt": "2026-12-19T23:52:47.799Z",
+   "updatedAt": "2026-12-19T23:52:47.799Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-19T23:52:47.799Z",
+     "by": "Operatör"
+    }
+   ],
+   "rating": null,
+   "review": null,
+   "courierRating": null,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0
+  },
+  {
+   "id": "o1042",
+   "no": "SF-1042",
+   "userId": "u2",
+   "userName": "Mehmet Ali",
+   "userPhone": "+359885550102",
+   "merchantId": "m2",
+   "merchantName": "Sofra Ev Yemekleri",
+   "merchantEmoji": "🍲",
+   "items": [
+    {
+     "itemId": "i1012",
+     "name": "Mercimek Çorbası",
+     "emoji": "🍜",
+     "qty": 1,
+     "unitPrice": 2.2,
+     "price": 2.2,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1014",
+     "name": "Tavuk Sote",
+     "emoji": "🍛",
+     "qty": 1,
+     "unitPrice": 5.9,
+     "price": 5.9,
+     "options": [
+      {
+       "group": "Yanında",
+       "name": "Pilav",
+       "price": 0
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "subtotal": 8.1,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 10.59,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "pending",
+   "changeFor": "",
+   "status": "preparing",
+   "villageId": "v1",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v1",
+    "text": "Çerkovna köyü, merkez cadde 8",
+    "note": "Camiden sonra ikinci sokak, mavi kapı",
+    "x": 39,
+    "y": 37,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": "r4",
+   "departTime": "18:30",
+   "courierId": null,
+   "deliveryCode": "8598",
+   "etaMin": 60,
+   "createdAt": "2026-12-19T23:16:47.799Z",
+   "updatedAt": "2026-12-19T23:16:47.799Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-19T23:16:47.799Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-19T23:19:47.799Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-19T23:26:47.799Z",
+     "by": "Sistem"
+    }
+   ],
+   "rating": null,
+   "review": null,
+   "courierRating": null,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0
+  },
+  {
+   "id": "o1043",
+   "no": "SF-1043",
+   "userId": "u3",
+   "userName": "Elena Petrova",
+   "userPhone": "+359885550103",
+   "merchantId": "m3",
+   "merchantName": "Bella Pizza",
+   "merchantEmoji": "🍕",
+   "items": [
+    {
+     "itemId": "i1024",
+     "name": "Karışık Pizza",
+     "emoji": "🍕",
+     "qty": 1,
+     "unitPrice": 11.2,
+     "price": 11.2,
+     "options": [
+      {
+       "group": "Boyut",
+       "name": "Büyük",
+       "price": 2
+      },
+      {
+       "group": "Hamur",
+       "name": "Kalın",
+       "price": 0
+      },
+      {
+       "group": "Ekstralar",
+       "name": "Ekstra mozzarella",
+       "price": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "itemId": "i1027",
+     "name": "Sezar Salata",
+     "emoji": "🥗",
+     "qty": 1,
+     "unitPrice": 5.5,
+     "price": 5.5,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 16.7,
+   "deliveryFee": 1.49,
+   "deliveryDiscount": 0,
+   "discount": 2.51,
+   "tip": 0,
+   "total": 15.68,
+   "couponCode": "JOKER15",
+   "paymentMethod": "card",
+   "paymentStatus": "pending",
+   "changeFor": "",
+   "status": "ready",
+   "villageId": "v0",
+   "zoneId": "zA",
+   "address": {
+    "villageId": "v0",
+    "text": "ul. Hristo Botev 12",
+    "note": "Üçüncü kat, zil çalışmıyor",
+    "x": 50,
+    "y": 50,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": null,
+   "deliveryCode": "7517",
+   "etaMin": 25,
+   "createdAt": "2026-12-19T23:10:47.799Z",
+   "updatedAt": "2026-12-19T23:10:47.799Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-19T23:10:47.799Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-19T23:12:47.799Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-19T23:18:47.799Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-19T23:50:47.799Z",
+     "by": "Sistem"
+    }
+   ],
+   "rating": null,
+   "review": null,
+   "courierRating": null,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0
+  },
+  {
+   "id": "o1044",
+   "no": "SF-1044",
+   "userId": "u4",
+   "userName": "Hasan Yılmaz",
+   "userPhone": "+359885550104",
+   "merchantId": "m1",
+   "merchantName": "Dulovo Kebap & Pide",
+   "merchantEmoji": "🥙",
+   "items": [
+    {
+     "itemId": "i1002",
+     "name": "Tavuk Şiş",
+     "emoji": "🍗",
+     "qty": 1,
+     "unitPrice": 6.9,
+     "price": 6.9,
+     "options": [
+      {
+       "group": "Acılık",
+       "name": "Acılı",
+       "price": 0
+      }
+     ],
+     "note": ""
+    },
+    {
+     "itemId": "i1004",
+     "name": "Karışık Pide",
+     "emoji": "🫓",
+     "qty": 1,
+     "unitPrice": 7,
+     "price": 7,
+     "options": [
+      {
+       "group": "Boyut",
+       "name": "Büyük",
+       "price": 1.5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "itemId": "i1008",
+     "name": "Ayran",
+     "emoji": "🥛",
+     "qty": 2,
+     "unitPrice": 1.2,
+     "price": 2.4,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 16.3,
+   "deliveryFee": 3.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 19.79,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "pending",
+   "changeFor": "",
+   "status": "onway",
+   "villageId": "v6",
+   "zoneId": "zC",
+   "address": {
+    "villageId": "v6",
+    "text": "Okorş köyü, okul sokak 3",
+    "note": "Muhtarlığın arkası, kırmızı çatı",
+    "x": 21,
+    "y": 24,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c1",
+   "deliveryCode": "6436",
+   "etaMin": 90,
+   "createdAt": "2026-12-19T22:19:47.799Z",
+   "updatedAt": "2026-12-19T22:19:47.799Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-19T22:19:47.799Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-19T22:21:47.799Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-19T22:26:47.799Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-19T22:54:47.799Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-19T23:02:47.799Z",
+     "by": "Emre Yılmaz"
+    }
+   ],
+   "rating": null,
+   "review": null,
+   "courierRating": null,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "onwayAt": "2026-12-19T23:02:47.799Z"
+  },
+  {
+   "id": "o1045",
+   "no": "SF-1045",
+   "userId": "u5",
+   "userName": "Fatma Kaya",
+   "userPhone": "+359885550105",
+   "merchantId": "m6",
+   "merchantName": "Sofra Market",
+   "merchantEmoji": "🛒",
+   "items": [
+    {
+     "itemId": "i1045",
+     "name": "Süt 1 L",
+     "emoji": "🥛",
+     "qty": 1,
+     "unitPrice": 1.3,
+     "price": 1.3,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1046",
+     "name": "Yumurta 10’lu",
+     "emoji": "🥚",
+     "qty": 1,
+     "unitPrice": 2.4,
+     "price": 2.4,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1047",
+     "name": "Beyaz Peynir 400 g",
+     "emoji": "🧀",
+     "qty": 2,
+     "unitPrice": 4.2,
+     "price": 8.4,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1049",
+     "name": "Domates 1 kg",
+     "emoji": "🍅",
+     "qty": 1,
+     "unitPrice": 2.1,
+     "price": 2.1,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1056",
+     "name": "Su 5 L",
+     "emoji": "💧",
+     "qty": 1,
+     "unitPrice": 1.2,
+     "price": 1.2,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 15.4,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 17.89,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "pending",
+   "changeFor": "",
+   "status": "accepted",
+   "villageId": "v2",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v2",
+    "text": "Vokil köyü, 15 numara",
+    "note": "Bakkalın yanındaki ev",
+    "x": 63,
+    "y": 39,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "whatsapp",
+   "runId": "r4",
+   "departTime": "18:30",
+   "courierId": null,
+   "deliveryCode": "5355",
+   "etaMin": 60,
+   "createdAt": "2026-12-19T23:42:47.799Z",
+   "updatedAt": "2026-12-19T23:42:47.799Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-19T23:42:47.799Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-19T23:45:47.799Z",
+     "by": "Sistem"
+    }
+   ],
+   "rating": null,
+   "review": null,
+   "courierRating": null,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0
+  },
+  {
+   "id": "o1046",
+   "no": "SF-1046",
+   "userId": "u6",
+   "userName": "İbrahim Çelik",
+   "userPhone": "+359885550106",
+   "merchantId": "m4",
+   "merchantName": "Burger House",
+   "merchantEmoji": "🍔",
+   "items": [
+    {
+     "itemId": "i1030",
+     "name": "Klasik Burger",
+     "emoji": "🍔",
+     "qty": 1,
+     "unitPrice": 7,
+     "price": 7,
+     "options": [
+      {
+       "group": "Menü Yap",
+       "name": "Menü (patates + içecek)",
+       "price": 2.5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "itemId": "i1032",
+     "name": "Tavuk Burger",
+     "emoji": "🍗",
+     "qty": 1,
+     "unitPrice": 4.9,
+     "price": 4.9,
+     "options": [
+      {
+       "group": "Menü Yap",
+       "name": "Sade",
+       "price": 0
+      },
+      {
+       "group": "Sos",
+       "name": "Acı",
+       "price": 0
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "subtotal": 11.9,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 14.39,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "pending",
+   "changeFor": "",
+   "status": "new",
+   "villageId": "v4",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v4",
+    "text": "Sekulovo köyü, çeşme mevkii 2",
+    "note": "Köy çeşmesinden sağa dönün",
+    "x": 65,
+    "y": 62,
+    "label": "Ev"
+   },
+   "note": "Telefonla sipariş - operatör: Selin",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "phone",
+   "runId": "r4",
+   "departTime": "18:30",
+   "courierId": null,
+   "deliveryCode": "4274",
+   "etaMin": 60,
+   "createdAt": "2026-12-19T23:48:47.799Z",
+   "updatedAt": "2026-12-19T23:48:47.799Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-19T23:48:47.799Z",
+     "by": "Operatör"
+    }
+   ],
+   "rating": null,
+   "review": null,
+   "courierRating": null,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0
+  },
+  {
+   "id": "o1047",
+   "no": "SF-1047",
+   "userId": "u2",
+   "userName": "Mehmet Ali",
+   "userPhone": "+359885550102",
+   "merchantId": "m5",
+   "merchantName": "Fırın Zlaten Klas",
+   "merchantEmoji": "🥖",
+   "items": [
+    {
+     "itemId": "i1037",
+     "name": "Beyaz Ekmek",
+     "emoji": "🍞",
+     "qty": 2,
+     "unitPrice": 0.9,
+     "price": 1.8,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1040",
+     "name": "Sade Simit",
+     "emoji": "🥨",
+     "qty": 4,
+     "unitPrice": 0.6,
+     "price": 2.4,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1041",
+     "name": "Peynirli Pogaça",
+     "emoji": "🥐",
+     "qty": 2,
+     "unitPrice": 1.2,
+     "price": 2.4,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 6.6,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 9.09,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "pending",
+   "changeFor": "",
+   "status": "onway",
+   "villageId": "v1",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v1",
+    "text": "Çerkovna köyü, merkez cadde 8",
+    "note": "Camiden sonra ikinci sokak, mavi kapı",
+    "x": 39,
+    "y": 37,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": "r3",
+   "departTime": "12:00",
+   "courierId": "c1",
+   "deliveryCode": "3193",
+   "etaMin": 60,
+   "createdAt": "2026-12-19T22:04:47.799Z",
+   "updatedAt": "2026-12-19T22:04:47.799Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-19T22:04:47.799Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-19T22:05:47.799Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-19T22:09:47.799Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-19T22:29:47.799Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-19T22:39:47.799Z",
+     "by": "Emre Yılmaz"
+    }
+   ],
+   "rating": null,
+   "review": null,
+   "courierRating": null,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "onwayAt": "2026-12-19T22:39:47.799Z"
+  },
+  {
+   "id": "o1048",
+   "no": "SF-1048",
+   "userId": "u3",
+   "userName": "Elena Petrova",
+   "userPhone": "+359885550103",
+   "merchantId": "m5",
+   "merchantName": "Fırın Zlaten Klas",
+   "merchantEmoji": "🥖",
+   "items": [
+    {
+     "itemId": "i1038",
+     "name": "Tam Buğday Ekmeği",
+     "emoji": "🍞",
+     "qty": 2,
+     "unitPrice": 1.3,
+     "price": 2.6,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1037",
+     "name": "Beyaz Ekmek",
+     "emoji": "🍞",
+     "qty": 1,
+     "unitPrice": 0.9,
+     "price": 0.9,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 3.5,
+   "deliveryFee": 1.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 4.99,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v0",
+   "zoneId": "zA",
+   "address": {
+    "villageId": "v0",
+    "text": "ul. Hristo Botev 12",
+    "note": "Üçüncü kat, zil çalışmıyor",
+    "x": 50,
+    "y": 50,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c1",
+   "deliveryCode": "2112",
+   "etaMin": 25,
+   "createdAt": "2026-12-20T07:05:00.000Z",
+   "updatedAt": "2026-12-20T07:05:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-20T07:05:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-20T07:07:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-20T07:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-20T07:25:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-20T07:30:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-20T07:53:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "Ekmekler sıcacıktı, çok hızlı geldi.",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-20T07:53:00.000Z"
+  },
+  {
+   "id": "o1049",
+   "no": "SF-1049",
+   "userId": "u1",
+   "userName": "Ayşe Demir",
+   "userPhone": "+359885550101",
+   "merchantId": "m2",
+   "merchantName": "Sofra Ev Yemekleri",
+   "merchantEmoji": "🍲",
+   "items": [
+    {
+     "itemId": "i1020",
+     "name": "Günün Menüsü",
+     "emoji": "🍱",
+     "qty": 1,
+     "unitPrice": 7.5,
+     "price": 7.5,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1012",
+     "name": "Mercimek Çorbası",
+     "emoji": "🍜",
+     "qty": 1,
+     "unitPrice": 2.2,
+     "price": 2.2,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 9.7,
+   "deliveryFee": 1.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 11.19,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v0",
+   "zoneId": "zA",
+   "address": {
+    "villageId": "v0",
+    "text": "ul. Nezavisimost 21, kat 2, daire 5",
+    "note": "Marketin karşısı, yeşil kapı",
+    "x": 50,
+    "y": 50,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c1",
+   "deliveryCode": "1031",
+   "etaMin": 25,
+   "createdAt": "2026-12-20T07:40:00.000Z",
+   "updatedAt": "2026-12-20T07:40:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-20T07:40:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-20T07:42:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-20T07:45:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-20T08:00:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-20T08:05:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-20T08:28:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "Günün menüsü harika.",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-20T08:28:00.000Z"
+  },
+  {
+   "id": "o1050",
+   "no": "SF-1050",
+   "userId": "u5",
+   "userName": "Fatma Kaya",
+   "userPhone": "+359885550105",
+   "merchantId": "m6",
+   "merchantName": "Sofra Market",
+   "merchantEmoji": "🛒",
+   "items": [
+    {
+     "itemId": "i1045",
+     "name": "Süt 1 L",
+     "emoji": "🥛",
+     "qty": 2,
+     "unitPrice": 1.3,
+     "price": 2.6,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1048",
+     "name": "Yoğurt 1 kg",
+     "emoji": "🍶",
+     "qty": 1,
+     "unitPrice": 2.6,
+     "price": 2.6,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1046",
+     "name": "Yumurta 10’lu",
+     "emoji": "🥚",
+     "qty": 1,
+     "unitPrice": 2.4,
+     "price": 2.4,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1049",
+     "name": "Domates 1 kg",
+     "emoji": "🍅",
+     "qty": 1,
+     "unitPrice": 2.1,
+     "price": 2.1,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1056",
+     "name": "Su 5 L",
+     "emoji": "💧",
+     "qty": 1,
+     "unitPrice": 1.2,
+     "price": 1.2,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 10.9,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 13.39,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v2",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v2",
+    "text": "Vokil köyü, 15 numara",
+    "note": "Bakkalın yanındaki ev",
+    "x": 63,
+    "y": 39,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": "r3",
+   "departTime": "12:00",
+   "courierId": "c1",
+   "deliveryCode": "8950",
+   "etaMin": 60,
+   "createdAt": "2026-12-20T08:20:00.000Z",
+   "updatedAt": "2026-12-20T08:20:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-20T08:20:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-20T08:22:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-20T08:25:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-20T08:40:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-20T08:45:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-20T09:08:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": null,
+   "review": null,
+   "courierRating": null,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-20T09:08:00.000Z"
+  },
+  {
+   "id": "o1051",
+   "no": "SF-1051",
+   "userId": "u2",
+   "userName": "Mehmet Ali",
+   "userPhone": "+359885550102",
+   "merchantId": "m1",
+   "merchantName": "Dulovo Kebap & Pide",
+   "merchantEmoji": "🥙",
+   "items": [
+    {
+     "itemId": "i1001",
+     "name": "Adana Kebap",
+     "emoji": "🍢",
+     "qty": 1,
+     "unitPrice": 7.9,
+     "price": 7.9,
+     "options": [
+      {
+       "group": "Acılık",
+       "name": "Bol acı",
+       "price": 0
+      }
+     ],
+     "note": ""
+    },
+    {
+     "itemId": "i1008",
+     "name": "Ayran",
+     "emoji": "🥛",
+     "qty": 1,
+     "unitPrice": 1.2,
+     "price": 1.2,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 9.1,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 11.59,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v1",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v1",
+    "text": "Çerkovna köyü, merkez cadde 8",
+    "note": "Camiden sonra ikinci sokak, mavi kapı",
+    "x": 39,
+    "y": 37,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": "r3",
+   "departTime": "12:00",
+   "courierId": "c1",
+   "deliveryCode": "7869",
+   "etaMin": 60,
+   "createdAt": "2026-12-20T09:15:00.000Z",
+   "updatedAt": "2026-12-20T09:15:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-20T09:15:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-20T09:17:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-20T09:20:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-20T09:35:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-20T09:40:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-20T10:03:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 4,
+   "review": "Kebap güzeldi, ayran biraz ılıktı.",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-20T10:03:00.000Z"
+  },
+  {
+   "id": "o1052",
+   "no": "SF-1052",
+   "userId": "u4",
+   "userName": "Hasan Yılmaz",
+   "userPhone": "+359885550104",
+   "merchantId": "m5",
+   "merchantName": "Fırın Zlaten Klas",
+   "merchantEmoji": "🥖",
+   "items": [
+    {
+     "itemId": "i1040",
+     "name": "Sade Simit",
+     "emoji": "🥨",
+     "qty": 3,
+     "unitPrice": 0.6,
+     "price": 1.8,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1037",
+     "name": "Beyaz Ekmek",
+     "emoji": "🍞",
+     "qty": 2,
+     "unitPrice": 0.9,
+     "price": 1.8,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 3.6,
+   "deliveryFee": 3.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 7.09,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v6",
+   "zoneId": "zC",
+   "address": {
+    "villageId": "v6",
+    "text": "Okorş köyü, okul sokak 3",
+    "note": "Muhtarlığın arkası, kırmızı çatı",
+    "x": 21,
+    "y": 24,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c1",
+   "deliveryCode": "6788",
+   "etaMin": 90,
+   "createdAt": "2026-12-20T09:50:00.000Z",
+   "updatedAt": "2026-12-20T09:50:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-20T09:50:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-20T09:52:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-20T09:55:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-20T10:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-20T10:15:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-20T10:38:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": null,
+   "review": null,
+   "courierRating": null,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-20T10:38:00.000Z"
+  },
+  {
+   "id": "o1053",
+   "no": "SF-1053",
+   "userId": "u3",
+   "userName": "Elena Petrova",
+   "userPhone": "+359885550103",
+   "merchantId": "m9",
+   "merchantName": "Tatlı Diyarı",
+   "merchantEmoji": "🍰",
+   "items": [
+    {
+     "itemId": "i1073",
+     "name": "Fıstıklı Baklava 250 g",
+     "emoji": "🥮",
+     "qty": 1,
+     "unitPrice": 5.9,
+     "price": 5.9,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1075",
+     "name": "Sütlaç",
+     "emoji": "🍮",
+     "qty": 1,
+     "unitPrice": 2.8,
+     "price": 2.8,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 8.7,
+   "deliveryFee": 1.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 10.19,
+   "couponCode": null,
+   "paymentMethod": "card",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v0",
+   "zoneId": "zA",
+   "address": {
+    "villageId": "v0",
+    "text": "ul. Hristo Botev 12",
+    "note": "Üçüncü kat, zil çalışmıyor",
+    "x": 50,
+    "y": 50,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c3",
+   "deliveryCode": "5707",
+   "etaMin": 25,
+   "createdAt": "2026-12-20T10:30:00.000Z",
+   "updatedAt": "2026-12-20T10:30:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-20T10:30:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-20T10:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-20T10:35:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-20T10:50:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-20T10:55:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-20T11:18:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "Baklava taze ve çıtırdı.",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-20T11:18:00.000Z"
+  },
+  {
+   "id": "o1054",
+   "no": "SF-1054",
+   "userId": "u1",
+   "userName": "Ayşe Demir",
+   "userPhone": "+359885550101",
+   "merchantId": "m3",
+   "merchantName": "Bella Pizza",
+   "merchantEmoji": "🍕",
+   "items": [
+    {
+     "itemId": "i1023",
+     "name": "Pepperoni",
+     "emoji": "🍕",
+     "qty": 1,
+     "unitPrice": 9.5,
+     "price": 9.5,
+     "options": [
+      {
+       "group": "Boyut",
+       "name": "Büyük",
+       "price": 2
+      },
+      {
+       "group": "Hamur",
+       "name": "İnce",
+       "price": 0
+      }
+     ],
+     "note": ""
+    },
+    {
+     "itemId": "i1028",
+     "name": "Kola 330 ml",
+     "emoji": "🥤",
+     "qty": 1,
+     "unitPrice": 1.5,
+     "price": 1.5,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 11,
+   "deliveryFee": 1.49,
+   "deliveryDiscount": 0,
+   "discount": 2,
+   "tip": 0,
+   "total": 10.49,
+   "couponCode": "SEPET10",
+   "paymentMethod": "card",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v0",
+   "zoneId": "zA",
+   "address": {
+    "villageId": "v0",
+    "text": "ul. Nezavisimost 21, kat 2, daire 5",
+    "note": "Marketin karşısı, yeşil kapı",
+    "x": 50,
+    "y": 50,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c3",
+   "deliveryCode": "4626",
+   "etaMin": 25,
+   "createdAt": "2026-12-20T11:10:00.000Z",
+   "updatedAt": "2026-12-20T11:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-20T11:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-20T11:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-20T11:15:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-20T11:30:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-20T11:35:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-20T11:58:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": null,
+   "review": null,
+   "courierRating": null,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-20T11:58:00.000Z"
+  },
+  {
+   "id": "o1055",
+   "no": "SF-1055",
+   "userId": "u5",
+   "userName": "Fatma Kaya",
+   "userPhone": "+359885550105",
+   "merchantId": "m2",
+   "merchantName": "Sofra Ev Yemekleri",
+   "merchantEmoji": "🍲",
+   "items": [
+    {
+     "itemId": "i1014",
+     "name": "Tavuk Sote",
+     "emoji": "🍛",
+     "qty": 1,
+     "unitPrice": 5.9,
+     "price": 5.9,
+     "options": [
+      {
+       "group": "Yanında",
+       "name": "Bulgur pilavı",
+       "price": 0
+      }
+     ],
+     "note": ""
+    },
+    {
+     "itemId": "i1015",
+     "name": "Karnıyarık",
+     "emoji": "🍆",
+     "qty": 1,
+     "unitPrice": 6.2,
+     "price": 6.2,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 12.1,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 14.59,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v2",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v2",
+    "text": "Vokil köyü, 15 numara",
+    "note": "Bakkalın yanındaki ev",
+    "x": 63,
+    "y": 39,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": "r3",
+   "departTime": "12:00",
+   "courierId": "c2",
+   "deliveryCode": "3545",
+   "etaMin": 60,
+   "createdAt": "2026-12-20T12:00:00.000Z",
+   "updatedAt": "2026-12-20T12:00:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-20T12:00:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-20T12:02:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-20T12:05:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-20T12:20:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-20T12:25:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-20T12:48:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": null,
+   "review": null,
+   "courierRating": null,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-20T12:48:00.000Z"
+  },
+  {
+   "id": "o1056",
+   "no": "SF-1056",
+   "userId": "u6",
+   "userName": "İbrahim Çelik",
+   "userPhone": "+359885550106",
+   "merchantId": "m4",
+   "merchantName": "Burger House",
+   "merchantEmoji": "🍔",
+   "items": [
+    {
+     "itemId": "i1031",
+     "name": "Double Burger",
+     "emoji": "🍔",
+     "qty": 1,
+     "unitPrice": 9.4,
+     "price": 9.4,
+     "options": [
+      {
+       "group": "Menü Yap",
+       "name": "Menü (patates + içecek)",
+       "price": 2.5
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "subtotal": 9.4,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 11.89,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "pending",
+   "changeFor": "",
+   "status": "cancelled",
+   "villageId": "v4",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v4",
+    "text": "Sekulovo köyü, çeşme mevkii 2",
+    "note": "Köy çeşmesinden sağa dönün",
+    "x": 65,
+    "y": 62,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": "r3",
+   "departTime": "12:00",
+   "courierId": null,
+   "deliveryCode": "2464",
+   "etaMin": 60,
+   "createdAt": "2026-12-20T12:45:00.000Z",
+   "updatedAt": "2026-12-20T12:45:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-20T12:45:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-20T12:47:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "cancelled",
+     "at": "2026-12-20T12:51:00.000Z",
+     "by": "Müşteri"
+    }
+   ],
+   "rating": null,
+   "review": null,
+   "courierRating": null,
+   "issue": null,
+   "cancelReason": "Müşteri vazgeçti",
+   "compensation": 0
+  },
+  {
+   "id": "o1057",
+   "no": "SF-1057",
+   "userId": "u3",
+   "userName": "Elena Petrova",
+   "userPhone": "+359885550103",
+   "merchantId": "m8",
+   "merchantName": "Eczane Vita",
+   "merchantEmoji": "💊",
+   "items": [
+    {
+     "itemId": "i1066",
+     "name": "Vitamin C 1000 mg",
+     "emoji": "🍊",
+     "qty": 1,
+     "unitPrice": 5.9,
+     "price": 5.9,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1067",
+     "name": "D Vitamini 1000 IU",
+     "emoji": "☀️",
+     "qty": 1,
+     "unitPrice": 6.4,
+     "price": 6.4,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 12.3,
+   "deliveryFee": 1.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 13.79,
+   "couponCode": null,
+   "paymentMethod": "card",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v0",
+   "zoneId": "zA",
+   "address": {
+    "villageId": "v0",
+    "text": "ul. Hristo Botev 12",
+    "note": "Üçüncü kat, zil çalışmıyor",
+    "x": 50,
+    "y": 50,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c2",
+   "deliveryCode": "1383",
+   "etaMin": 25,
+   "createdAt": "2026-12-20T13:20:00.000Z",
+   "updatedAt": "2026-12-20T13:20:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-20T13:20:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-20T13:22:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-20T13:25:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-20T13:40:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-20T13:45:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-20T14:08:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-20T14:08:00.000Z"
+  },
+  {
+   "id": "o1058",
+   "no": "SF-1058",
+   "userId": "u1",
+   "userName": "Ayşe Demir",
+   "userPhone": "+359885550101",
+   "merchantId": "m1",
+   "merchantName": "Dulovo Kebap & Pide",
+   "merchantEmoji": "🥙",
+   "items": [
+    {
+     "itemId": "i1003",
+     "name": "Karışık Izgara",
+     "emoji": "🥩",
+     "qty": 1,
+     "unitPrice": 11.9,
+     "price": 11.9,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 11.9,
+   "deliveryFee": 1.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 13.39,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v0",
+   "zoneId": "zA",
+   "address": {
+    "villageId": "v0",
+    "text": "ul. Nezavisimost 21, kat 2, daire 5",
+    "note": "Marketin karşısı, yeşil kapı",
+    "x": 50,
+    "y": 50,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c1",
+   "deliveryCode": "9302",
+   "etaMin": 25,
+   "createdAt": "2026-12-19T09:10:00.000Z",
+   "updatedAt": "2026-12-19T09:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-19T09:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-19T09:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-19T09:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-19T09:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-19T09:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-19T10:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "Karışık ızgara çok lezzetliydi.",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-19T10:05:00.000Z"
+  },
+  {
+   "id": "o1059",
+   "no": "SF-1059",
+   "userId": "u2",
+   "userName": "Mehmet Ali",
+   "userPhone": "+359885550102",
+   "merchantId": "m2",
+   "merchantName": "Sofra Ev Yemekleri",
+   "merchantEmoji": "🍲",
+   "items": [
+    {
+     "itemId": "i1012",
+     "name": "Mercimek Çorbası",
+     "emoji": "🍜",
+     "qty": 1,
+     "unitPrice": 2.2,
+     "price": 2.2,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1013",
+     "name": "Günün Çorbası",
+     "emoji": "🥣",
+     "qty": 1,
+     "unitPrice": 2.4,
+     "price": 2.4,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1018",
+     "name": "Tereyağlı Pilav",
+     "emoji": "🍚",
+     "qty": 1,
+     "unitPrice": 2,
+     "price": 2,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 6.6,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 9.09,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v1",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v1",
+    "text": "Çerkovna köyü, merkez cadde 8",
+    "note": "Camiden sonra ikinci sokak, mavi kapı",
+    "x": 39,
+    "y": 37,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": "r1",
+   "departTime": "12:00",
+   "courierId": "c1",
+   "deliveryCode": "8221",
+   "etaMin": 60,
+   "createdAt": "2026-12-19T10:10:00.000Z",
+   "updatedAt": "2026-12-19T10:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-19T10:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-19T10:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-19T10:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-19T10:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-19T10:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-19T11:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "Sıcak sıcak geldi, teşekkürler.",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-19T11:05:00.000Z"
+  },
+  {
+   "id": "o1060",
+   "no": "SF-1060",
+   "userId": "u3",
+   "userName": "Elena Petrova",
+   "userPhone": "+359885550103",
+   "merchantId": "m9",
+   "merchantName": "Tatlı Diyarı",
+   "merchantEmoji": "🍰",
+   "items": [
+    {
+     "itemId": "i1074",
+     "name": "Kadayıflı Baklava 250 g",
+     "emoji": "🍯",
+     "qty": 1,
+     "unitPrice": 5.5,
+     "price": 5.5,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1076",
+     "name": "Kazandibi",
+     "emoji": "🍮",
+     "qty": 1,
+     "unitPrice": 3.2,
+     "price": 3.2,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 8.7,
+   "deliveryFee": 1.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 10.19,
+   "couponCode": null,
+   "paymentMethod": "card",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v0",
+   "zoneId": "zA",
+   "address": {
+    "villageId": "v0",
+    "text": "ul. Hristo Botev 12",
+    "note": "Üçüncü kat, zil çalışmıyor",
+    "x": 50,
+    "y": 50,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c2",
+   "deliveryCode": "7140",
+   "etaMin": 25,
+   "createdAt": "2026-12-19T15:10:00.000Z",
+   "updatedAt": "2026-12-19T15:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-19T15:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-19T15:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-19T15:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-19T15:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-19T15:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-19T16:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 4,
+   "review": "Tatlılar güzeldi.",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-19T16:05:00.000Z"
+  },
+  {
+   "id": "o1061",
+   "no": "SF-1061",
+   "userId": "u4",
+   "userName": "Hasan Yılmaz",
+   "userPhone": "+359885550104",
+   "merchantId": "m1",
+   "merchantName": "Dulovo Kebap & Pide",
+   "merchantEmoji": "🥙",
+   "items": [
+    {
+     "itemId": "i1004",
+     "name": "Karışık Pide",
+     "emoji": "🫓",
+     "qty": 2,
+     "unitPrice": 7,
+     "price": 14,
+     "options": [
+      {
+       "group": "Boyut",
+       "name": "Büyük",
+       "price": 1.5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "itemId": "i1009",
+     "name": "Şalgam",
+     "emoji": "🧃",
+     "qty": 1,
+     "unitPrice": 1.3,
+     "price": 1.3,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 15.3,
+   "deliveryFee": 3.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 18.79,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v6",
+   "zoneId": "zC",
+   "address": {
+    "villageId": "v6",
+    "text": "Okorş köyü, okul sokak 3",
+    "note": "Muhtarlığın arkası, kırmızı çatı",
+    "x": 21,
+    "y": 24,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": "r2",
+   "departTime": "18:30",
+   "courierId": "c2",
+   "deliveryCode": "6059",
+   "etaMin": 90,
+   "createdAt": "2026-12-19T16:10:00.000Z",
+   "updatedAt": "2026-12-19T16:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-19T16:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-19T16:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-19T16:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-19T16:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-19T16:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-19T17:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": null,
+   "review": null,
+   "courierRating": null,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-19T17:05:00.000Z"
+  },
+  {
+   "id": "o1062",
+   "no": "SF-1062",
+   "userId": "u5",
+   "userName": "Fatma Kaya",
+   "userPhone": "+359885550105",
+   "merchantId": "m6",
+   "merchantName": "Sofra Market",
+   "merchantEmoji": "🛒",
+   "items": [
+    {
+     "itemId": "i1045",
+     "name": "Süt 1 L",
+     "emoji": "🥛",
+     "qty": 1,
+     "unitPrice": 1.3,
+     "price": 1.3,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1052",
+     "name": "Ayçiçek Yağı 1 L",
+     "emoji": "🛢️",
+     "qty": 1,
+     "unitPrice": 2.9,
+     "price": 2.9,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1047",
+     "name": "Beyaz Peynir 400 g",
+     "emoji": "🧀",
+     "qty": 1,
+     "unitPrice": 4.2,
+     "price": 4.2,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1056",
+     "name": "Su 5 L",
+     "emoji": "💧",
+     "qty": 1,
+     "unitPrice": 1.2,
+     "price": 1.2,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1046",
+     "name": "Yumurta 10’lu",
+     "emoji": "🥚",
+     "qty": 1,
+     "unitPrice": 2.4,
+     "price": 2.4,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 12,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 14.49,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v2",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v2",
+    "text": "Vokil köyü, 15 numara",
+    "note": "Bakkalın yanındaki ev",
+    "x": 63,
+    "y": 39,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": "r2",
+   "departTime": "18:30",
+   "courierId": "c2",
+   "deliveryCode": "4978",
+   "etaMin": 60,
+   "createdAt": "2026-12-19T16:10:00.000Z",
+   "updatedAt": "2026-12-19T16:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-19T16:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-19T16:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-19T16:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-19T16:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-19T16:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-19T17:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-19T17:05:00.000Z"
+  },
+  {
+   "id": "o1063",
+   "no": "SF-1063",
+   "userId": "u2",
+   "userName": "Mehmet Ali",
+   "userPhone": "+359885550102",
+   "merchantId": "m5",
+   "merchantName": "Fırın Zlaten Klas",
+   "merchantEmoji": "🥖",
+   "items": [
+    {
+     "itemId": "i1040",
+     "name": "Sade Simit",
+     "emoji": "🥨",
+     "qty": 2,
+     "unitPrice": 0.6,
+     "price": 1.2,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1042",
+     "name": "Zeytinli Pogaça",
+     "emoji": "🥐",
+     "qty": 2,
+     "unitPrice": 1.2,
+     "price": 2.4,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 3.6,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 6.09,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v1",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v1",
+    "text": "Çerkovna köyü, merkez cadde 8",
+    "note": "Camiden sonra ikinci sokak, mavi kapı",
+    "x": 39,
+    "y": 37,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c1",
+   "deliveryCode": "3897",
+   "etaMin": 60,
+   "createdAt": "2026-12-18T09:10:00.000Z",
+   "updatedAt": "2026-12-18T09:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-18T09:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-18T09:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-18T09:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-18T09:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-18T09:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-18T10:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-18T10:05:00.000Z"
+  },
+  {
+   "id": "o1064",
+   "no": "SF-1064",
+   "userId": "u6",
+   "userName": "İbrahim Çelik",
+   "userPhone": "+359885550106",
+   "merchantId": "m4",
+   "merchantName": "Burger House",
+   "merchantEmoji": "🍔",
+   "items": [
+    {
+     "itemId": "i1030",
+     "name": "Klasik Burger",
+     "emoji": "🍔",
+     "qty": 2,
+     "unitPrice": 7,
+     "price": 14,
+     "options": [
+      {
+       "group": "Menü Yap",
+       "name": "Menü (patates + içecek)",
+       "price": 2.5
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "subtotal": 14,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 2.8,
+   "tip": 0,
+   "total": 13.69,
+   "couponCode": "HOSGELDIN",
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v4",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v4",
+    "text": "Sekulovo köyü, çeşme mevkii 2",
+    "note": "Köy çeşmesinden sağa dönün",
+    "x": 65,
+    "y": 62,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c1",
+   "deliveryCode": "2816",
+   "etaMin": 60,
+   "createdAt": "2026-12-18T10:10:00.000Z",
+   "updatedAt": "2026-12-18T10:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-18T10:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-18T10:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-18T10:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-18T10:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-18T10:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-18T11:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 4,
+   "review": "Menü doyurucuydu.",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-18T11:05:00.000Z"
+  },
+  {
+   "id": "o1065",
+   "no": "SF-1065",
+   "userId": "u1",
+   "userName": "Ayşe Demir",
+   "userPhone": "+359885550101",
+   "merchantId": "m3",
+   "merchantName": "Bella Pizza",
+   "merchantEmoji": "🍕",
+   "items": [
+    {
+     "itemId": "i1026",
+     "name": "Dört Peynirli",
+     "emoji": "🧀",
+     "qty": 1,
+     "unitPrice": 8.9,
+     "price": 8.9,
+     "options": [
+      {
+       "group": "Boyut",
+       "name": "Orta",
+       "price": 0
+      }
+     ],
+     "note": ""
+    },
+    {
+     "itemId": "i1028",
+     "name": "Kola 330 ml",
+     "emoji": "🥤",
+     "qty": 1,
+     "unitPrice": 1.5,
+     "price": 1.5,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 10.4,
+   "deliveryFee": 1.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 11.89,
+   "couponCode": null,
+   "paymentMethod": "card",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v0",
+   "zoneId": "zA",
+   "address": {
+    "villageId": "v0",
+    "text": "ul. Nezavisimost 21, kat 2, daire 5",
+    "note": "Marketin karşısı, yeşil kapı",
+    "x": 50,
+    "y": 50,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c3",
+   "deliveryCode": "1735",
+   "etaMin": 25,
+   "createdAt": "2026-12-18T15:10:00.000Z",
+   "updatedAt": "2026-12-18T15:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-18T15:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-18T15:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-18T15:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-18T15:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-18T15:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-18T16:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 4,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-18T16:05:00.000Z"
+  },
+  {
+   "id": "o1066",
+   "no": "SF-1066",
+   "userId": "u3",
+   "userName": "Elena Petrova",
+   "userPhone": "+359885550103",
+   "merchantId": "m2",
+   "merchantName": "Sofra Ev Yemekleri",
+   "merchantEmoji": "🍲",
+   "items": [
+    {
+     "itemId": "i1021",
+     "name": "Sütlaç",
+     "emoji": "🍮",
+     "qty": 1,
+     "unitPrice": 2.5,
+     "price": 2.5,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1015",
+     "name": "Karnıyarık",
+     "emoji": "🍆",
+     "qty": 1,
+     "unitPrice": 6.2,
+     "price": 6.2,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 8.7,
+   "deliveryFee": 1.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 10.19,
+   "couponCode": null,
+   "paymentMethod": "card",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v0",
+   "zoneId": "zA",
+   "address": {
+    "villageId": "v0",
+    "text": "ul. Hristo Botev 12",
+    "note": "Üçüncü kat, zil çalışmıyor",
+    "x": 50,
+    "y": 50,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c3",
+   "deliveryCode": "9654",
+   "etaMin": 25,
+   "createdAt": "2026-12-18T16:10:00.000Z",
+   "updatedAt": "2026-12-18T16:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-18T16:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-18T16:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-18T16:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-18T16:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-18T16:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-18T17:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "Karnıyarık enfes.",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-18T17:05:00.000Z"
+  },
+  {
+   "id": "o1067",
+   "no": "SF-1067",
+   "userId": "u5",
+   "userName": "Fatma Kaya",
+   "userPhone": "+359885550105",
+   "merchantId": "m1",
+   "merchantName": "Dulovo Kebap & Pide",
+   "merchantEmoji": "🥙",
+   "items": [
+    {
+     "itemId": "i1001",
+     "name": "Adana Kebap",
+     "emoji": "🍢",
+     "qty": 1,
+     "unitPrice": 7.9,
+     "price": 7.9,
+     "options": [
+      {
+       "group": "Acılık",
+       "name": "Normal",
+       "price": 0
+      }
+     ],
+     "note": ""
+    },
+    {
+     "itemId": "i1007",
+     "name": "Lahmacun",
+     "emoji": "🌯",
+     "qty": 2,
+     "unitPrice": 2.5,
+     "price": 5,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 12.9,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 15.39,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v2",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v2",
+    "text": "Vokil köyü, 15 numara",
+    "note": "Bakkalın yanındaki ev",
+    "x": 63,
+    "y": 39,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c1",
+   "deliveryCode": "8573",
+   "etaMin": 60,
+   "createdAt": "2026-12-18T17:10:00.000Z",
+   "updatedAt": "2026-12-18T17:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-18T17:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-18T17:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-18T17:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-18T17:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-18T17:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-18T18:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-18T18:05:00.000Z"
+  },
+  {
+   "id": "o1068",
+   "no": "SF-1068",
+   "userId": "u4",
+   "userName": "Hasan Yılmaz",
+   "userPhone": "+359885550104",
+   "merchantId": "m6",
+   "merchantName": "Sofra Market",
+   "merchantEmoji": "🛒",
+   "items": [
+    {
+     "itemId": "i1048",
+     "name": "Yoğurt 1 kg",
+     "emoji": "🍶",
+     "qty": 1,
+     "unitPrice": 2.6,
+     "price": 2.6,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1049",
+     "name": "Domates 1 kg",
+     "emoji": "🍅",
+     "qty": 1,
+     "unitPrice": 2.1,
+     "price": 2.1,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1056",
+     "name": "Su 5 L",
+     "emoji": "💧",
+     "qty": 1,
+     "unitPrice": 1.2,
+     "price": 1.2,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1046",
+     "name": "Yumurta 10’lu",
+     "emoji": "🥚",
+     "qty": 1,
+     "unitPrice": 2.4,
+     "price": 2.4,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1045",
+     "name": "Süt 1 L",
+     "emoji": "🥛",
+     "qty": 1,
+     "unitPrice": 1.3,
+     "price": 1.3,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1053",
+     "name": "Makarna 500 g",
+     "emoji": "🍝",
+     "qty": 1,
+     "unitPrice": 0.95,
+     "price": 0.95,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 10.55,
+   "deliveryFee": 3.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 14.04,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v6",
+   "zoneId": "zC",
+   "address": {
+    "villageId": "v6",
+    "text": "Okorş köyü, okul sokak 3",
+    "note": "Muhtarlığın arkası, kırmızı çatı",
+    "x": 21,
+    "y": 24,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c2",
+   "deliveryCode": "7492",
+   "etaMin": 90,
+   "createdAt": "2026-12-18T17:10:00.000Z",
+   "updatedAt": "2026-12-18T17:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-18T17:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-18T17:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-18T17:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-18T17:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-18T17:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-18T18:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 4,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-18T18:05:00.000Z"
+  },
+  {
+   "id": "o1069",
+   "no": "SF-1069",
+   "userId": "u1",
+   "userName": "Ayşe Demir",
+   "userPhone": "+359885550101",
+   "merchantId": "m5",
+   "merchantName": "Fırın Zlaten Klas",
+   "merchantEmoji": "🥖",
+   "items": [
+    {
+     "itemId": "i1040",
+     "name": "Sade Simit",
+     "emoji": "🥨",
+     "qty": 3,
+     "unitPrice": 0.6,
+     "price": 1.8,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1043",
+     "name": "Ayçöreği",
+     "emoji": "🥮",
+     "qty": 2,
+     "unitPrice": 1.1,
+     "price": 2.2,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 4,
+   "deliveryFee": 1.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 5.49,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v0",
+   "zoneId": "zA",
+   "address": {
+    "villageId": "v0",
+    "text": "ul. Nezavisimost 21, kat 2, daire 5",
+    "note": "Marketin karşısı, yeşil kapı",
+    "x": 50,
+    "y": 50,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c1",
+   "deliveryCode": "6411",
+   "etaMin": 25,
+   "createdAt": "2026-12-17T09:10:00.000Z",
+   "updatedAt": "2026-12-17T09:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-17T09:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-17T09:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-17T09:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-17T09:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-17T09:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-17T10:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-17T10:05:00.000Z"
+  },
+  {
+   "id": "o1070",
+   "no": "SF-1070",
+   "userId": "u3",
+   "userName": "Elena Petrova",
+   "userPhone": "+359885550103",
+   "merchantId": "m1",
+   "merchantName": "Dulovo Kebap & Pide",
+   "merchantEmoji": "🥙",
+   "items": [
+    {
+     "itemId": "i1002",
+     "name": "Tavuk Şiş",
+     "emoji": "🍗",
+     "qty": 1,
+     "unitPrice": 6.9,
+     "price": 6.9,
+     "options": [
+      {
+       "group": "Acılık",
+       "name": "Acılı",
+       "price": 0
+      }
+     ],
+     "note": ""
+    },
+    {
+     "itemId": "i1005",
+     "name": "Kıymalı Pide",
+     "emoji": "🫓",
+     "qty": 1,
+     "unitPrice": 4.9,
+     "price": 4.9,
+     "options": [
+      {
+       "group": "Boyut",
+       "name": "Normal",
+       "price": 0
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "subtotal": 11.8,
+   "deliveryFee": 1.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 13.29,
+   "couponCode": null,
+   "paymentMethod": "card",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v0",
+   "zoneId": "zA",
+   "address": {
+    "villageId": "v0",
+    "text": "ul. Hristo Botev 12",
+    "note": "Üçüncü kat, zil çalışmıyor",
+    "x": 50,
+    "y": 50,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c1",
+   "deliveryCode": "5330",
+   "etaMin": 25,
+   "createdAt": "2026-12-17T10:10:00.000Z",
+   "updatedAt": "2026-12-17T10:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-17T10:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-17T10:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-17T10:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-17T10:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-17T10:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-17T11:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-17T11:05:00.000Z"
+  },
+  {
+   "id": "o1071",
+   "no": "SF-1071",
+   "userId": "u2",
+   "userName": "Mehmet Ali",
+   "userPhone": "+359885550102",
+   "merchantId": "m2",
+   "merchantName": "Sofra Ev Yemekleri",
+   "merchantEmoji": "🍲",
+   "items": [
+    {
+     "itemId": "i1020",
+     "name": "Günün Menüsü",
+     "emoji": "🍱",
+     "qty": 2,
+     "unitPrice": 7.5,
+     "price": 15,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 15,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 17.49,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v1",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v1",
+    "text": "Çerkovna köyü, merkez cadde 8",
+    "note": "Camiden sonra ikinci sokak, mavi kapı",
+    "x": 39,
+    "y": 37,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c2",
+   "deliveryCode": "4249",
+   "etaMin": 60,
+   "createdAt": "2026-12-17T15:10:00.000Z",
+   "updatedAt": "2026-12-17T15:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-17T15:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-17T15:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-17T15:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-17T15:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-17T15:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-17T16:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "Fiyat/performans çok iyi.",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-17T16:05:00.000Z"
+  },
+  {
+   "id": "o1072",
+   "no": "SF-1072",
+   "userId": "u5",
+   "userName": "Fatma Kaya",
+   "userPhone": "+359885550105",
+   "merchantId": "m9",
+   "merchantName": "Tatlı Diyarı",
+   "merchantEmoji": "🍰",
+   "items": [
+    {
+     "itemId": "i1073",
+     "name": "Fıstıklı Baklava 250 g",
+     "emoji": "🥮",
+     "qty": 1,
+     "unitPrice": 11.1,
+     "price": 11.1,
+     "options": [
+      {
+       "group": "Miktar",
+       "name": "500 g",
+       "price": 5.2
+      }
+     ],
+     "note": ""
+    },
+    {
+     "itemId": "i1074",
+     "name": "Kadayıflı Baklava 250 g",
+     "emoji": "🍯",
+     "qty": 1,
+     "unitPrice": 5.5,
+     "price": 5.5,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 16.6,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 19.09,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v2",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v2",
+    "text": "Vokil köyü, 15 numara",
+    "note": "Bakkalın yanındaki ev",
+    "x": 63,
+    "y": 39,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c2",
+   "deliveryCode": "3168",
+   "etaMin": 60,
+   "createdAt": "2026-12-17T16:10:00.000Z",
+   "updatedAt": "2026-12-17T16:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-17T16:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-17T16:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-17T16:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-17T16:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-17T16:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-17T17:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-17T17:05:00.000Z"
+  },
+  {
+   "id": "o1073",
+   "no": "SF-1073",
+   "userId": "u6",
+   "userName": "İbrahim Çelik",
+   "userPhone": "+359885550106",
+   "merchantId": "m6",
+   "merchantName": "Sofra Market",
+   "merchantEmoji": "🛒",
+   "items": [
+    {
+     "itemId": "i1046",
+     "name": "Yumurta 10’lu",
+     "emoji": "🥚",
+     "qty": 1,
+     "unitPrice": 2.4,
+     "price": 2.4,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1045",
+     "name": "Süt 1 L",
+     "emoji": "🥛",
+     "qty": 2,
+     "unitPrice": 1.3,
+     "price": 2.6,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1051",
+     "name": "Muz 1 kg",
+     "emoji": "🍌",
+     "qty": 1,
+     "unitPrice": 1.9,
+     "price": 1.9,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1052",
+     "name": "Ayçiçek Yağı 1 L",
+     "emoji": "🛢️",
+     "qty": 1,
+     "unitPrice": 2.9,
+     "price": 2.9,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1049",
+     "name": "Domates 1 kg",
+     "emoji": "🍅",
+     "qty": 1,
+     "unitPrice": 2.1,
+     "price": 2.1,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 11.9,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 14.39,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v4",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v4",
+    "text": "Sekulovo köyü, çeşme mevkii 2",
+    "note": "Köy çeşmesinden sağa dönün",
+    "x": 65,
+    "y": 62,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c3",
+   "deliveryCode": "2087",
+   "etaMin": 60,
+   "createdAt": "2026-12-17T17:10:00.000Z",
+   "updatedAt": "2026-12-17T17:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-17T17:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-17T17:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-17T17:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-17T17:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-17T17:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-17T18:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 4,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-17T18:05:00.000Z"
+  },
+  {
+   "id": "o1074",
+   "no": "SF-1074",
+   "userId": "u4",
+   "userName": "Hasan Yılmaz",
+   "userPhone": "+359885550104",
+   "merchantId": "m2",
+   "merchantName": "Sofra Ev Yemekleri",
+   "merchantEmoji": "🍲",
+   "items": [
+    {
+     "itemId": "i1016",
+     "name": "Yaprak Sarma",
+     "emoji": "🌯",
+     "qty": 1,
+     "unitPrice": 5.5,
+     "price": 5.5,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1013",
+     "name": "Günün Çorbası",
+     "emoji": "🥣",
+     "qty": 1,
+     "unitPrice": 2.4,
+     "price": 2.4,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 7.9,
+   "deliveryFee": 3.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 11.39,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v6",
+   "zoneId": "zC",
+   "address": {
+    "villageId": "v6",
+    "text": "Okorş köyü, okul sokak 3",
+    "note": "Muhtarlığın arkası, kırmızı çatı",
+    "x": 21,
+    "y": 24,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c1",
+   "deliveryCode": "1006",
+   "etaMin": 90,
+   "createdAt": "2026-12-16T09:10:00.000Z",
+   "updatedAt": "2026-12-16T09:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-16T09:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-16T09:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-16T09:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-16T09:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-16T09:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-16T10:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 4,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-16T10:05:00.000Z"
+  },
+  {
+   "id": "o1075",
+   "no": "SF-1075",
+   "userId": "u1",
+   "userName": "Ayşe Demir",
+   "userPhone": "+359885550101",
+   "merchantId": "m8",
+   "merchantName": "Eczane Vita",
+   "merchantEmoji": "💊",
+   "items": [
+    {
+     "itemId": "i1066",
+     "name": "Vitamin C 1000 mg",
+     "emoji": "🍊",
+     "qty": 2,
+     "unitPrice": 5.9,
+     "price": 11.8,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1065",
+     "name": "Parasetamol 500 mg",
+     "emoji": "💊",
+     "qty": 1,
+     "unitPrice": 2.5,
+     "price": 2.5,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 14.3,
+   "deliveryFee": 1.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 15.79,
+   "couponCode": null,
+   "paymentMethod": "card",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v0",
+   "zoneId": "zA",
+   "address": {
+    "villageId": "v0",
+    "text": "ul. Nezavisimost 21, kat 2, daire 5",
+    "note": "Marketin karşısı, yeşil kapı",
+    "x": 50,
+    "y": 50,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c1",
+   "deliveryCode": "8925",
+   "etaMin": 25,
+   "createdAt": "2026-12-16T10:10:00.000Z",
+   "updatedAt": "2026-12-16T10:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-16T10:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-16T10:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-16T10:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-16T10:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-16T10:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-16T11:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-16T11:05:00.000Z"
+  },
+  {
+   "id": "o1076",
+   "no": "SF-1076",
+   "userId": "u3",
+   "userName": "Elena Petrova",
+   "userPhone": "+359885550103",
+   "merchantId": "m4",
+   "merchantName": "Burger House",
+   "merchantEmoji": "🍔",
+   "items": [
+    {
+     "itemId": "i1030",
+     "name": "Klasik Burger",
+     "emoji": "🍔",
+     "qty": 1,
+     "unitPrice": 7,
+     "price": 7,
+     "options": [
+      {
+       "group": "Menü Yap",
+       "name": "Menü (patates + içecek)",
+       "price": 2.5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "itemId": "i1036",
+     "name": "Soğuk Çay",
+     "emoji": "🧊",
+     "qty": 1,
+     "unitPrice": 1.3,
+     "price": 1.3,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 8.3,
+   "deliveryFee": 1.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 9.79,
+   "couponCode": null,
+   "paymentMethod": "card",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v0",
+   "zoneId": "zA",
+   "address": {
+    "villageId": "v0",
+    "text": "ul. Hristo Botev 12",
+    "note": "Üçüncü kat, zil çalışmıyor",
+    "x": 50,
+    "y": 50,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c3",
+   "deliveryCode": "7844",
+   "etaMin": 25,
+   "createdAt": "2026-12-16T15:10:00.000Z",
+   "updatedAt": "2026-12-16T15:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-16T15:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-16T15:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-16T15:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-16T15:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-16T15:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-16T16:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 4,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-16T16:05:00.000Z"
+  },
+  {
+   "id": "o1077",
+   "no": "SF-1077",
+   "userId": "u5",
+   "userName": "Fatma Kaya",
+   "userPhone": "+359885550105",
+   "merchantId": "m7",
+   "merchantName": "Manav Taze",
+   "merchantEmoji": "🥬",
+   "items": [
+    {
+     "itemId": "i1057",
+     "name": "Elma 1 kg",
+     "emoji": "🍎",
+     "qty": 2,
+     "unitPrice": 1.4,
+     "price": 2.8,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1058",
+     "name": "Portakal 1 kg",
+     "emoji": "🍊",
+     "qty": 1,
+     "unitPrice": 1.7,
+     "price": 1.7,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1059",
+     "name": "Çilek 500 g",
+     "emoji": "🍓",
+     "qty": 2,
+     "unitPrice": 2.8,
+     "price": 5.6,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 10.1,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 12.59,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v2",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v2",
+    "text": "Vokil köyü, 15 numara",
+    "note": "Bakkalın yanındaki ev",
+    "x": 63,
+    "y": 39,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c2",
+   "deliveryCode": "6763",
+   "etaMin": 60,
+   "createdAt": "2026-12-16T16:10:00.000Z",
+   "updatedAt": "2026-12-16T16:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-16T16:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-16T16:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-16T16:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-16T16:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-16T16:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-16T17:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-16T17:05:00.000Z"
+  },
+  {
+   "id": "o1078",
+   "no": "SF-1078",
+   "userId": "u2",
+   "userName": "Mehmet Ali",
+   "userPhone": "+359885550102",
+   "merchantId": "m1",
+   "merchantName": "Dulovo Kebap & Pide",
+   "merchantEmoji": "🥙",
+   "items": [
+    {
+     "itemId": "i1001",
+     "name": "Adana Kebap",
+     "emoji": "🍢",
+     "qty": 1,
+     "unitPrice": 7.9,
+     "price": 7.9,
+     "options": [
+      {
+       "group": "Acılık",
+       "name": "Bol acı",
+       "price": 0
+      }
+     ],
+     "note": ""
+    },
+    {
+     "itemId": "i1008",
+     "name": "Ayran",
+     "emoji": "🥛",
+     "qty": 1,
+     "unitPrice": 1.2,
+     "price": 1.2,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 9.1,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 11.59,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v1",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v1",
+    "text": "Çerkovna köyü, merkez cadde 8",
+    "note": "Camiden sonra ikinci sokak, mavi kapı",
+    "x": 39,
+    "y": 37,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c1",
+   "deliveryCode": "5682",
+   "etaMin": 60,
+   "createdAt": "2026-12-16T17:10:00.000Z",
+   "updatedAt": "2026-12-16T17:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-16T17:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-16T17:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-16T17:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-16T17:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-16T17:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-16T18:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-16T18:05:00.000Z"
+  },
+  {
+   "id": "o1079",
+   "no": "SF-1079",
+   "userId": "u6",
+   "userName": "İbrahim Çelik",
+   "userPhone": "+359885550106",
+   "merchantId": "m3",
+   "merchantName": "Bella Pizza",
+   "merchantEmoji": "🍕",
+   "items": [
+    {
+     "itemId": "i1024",
+     "name": "Karışık Pizza",
+     "emoji": "🍕",
+     "qty": 1,
+     "unitPrice": 8.2,
+     "price": 8.2,
+     "options": [
+      {
+       "group": "Boyut",
+       "name": "Orta",
+       "price": 0
+      },
+      {
+       "group": "Hamur",
+       "name": "Kalın",
+       "price": 0
+      }
+     ],
+     "note": ""
+    },
+    {
+     "itemId": "i1027",
+     "name": "Sezar Salata",
+     "emoji": "🥗",
+     "qty": 1,
+     "unitPrice": 5.5,
+     "price": 5.5,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 13.7,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 2,
+   "tip": 0,
+   "total": 14.19,
+   "couponCode": "SEPET10",
+   "paymentMethod": "card",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v4",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v4",
+    "text": "Sekulovo köyü, çeşme mevkii 2",
+    "note": "Köy çeşmesinden sağa dönün",
+    "x": 65,
+    "y": 62,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c3",
+   "deliveryCode": "4601",
+   "etaMin": 60,
+   "createdAt": "2026-12-15T09:10:00.000Z",
+   "updatedAt": "2026-12-15T09:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-15T09:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-15T09:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-15T09:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-15T09:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-15T09:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-15T10:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 4,
+   "review": "Pizza kenarları biraz kuru.",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-15T10:05:00.000Z"
+  },
+  {
+   "id": "o1080",
+   "no": "SF-1080",
+   "userId": "u2",
+   "userName": "Mehmet Ali",
+   "userPhone": "+359885550102",
+   "merchantId": "m5",
+   "merchantName": "Fırın Zlaten Klas",
+   "merchantEmoji": "🥖",
+   "items": [
+    {
+     "itemId": "i1037",
+     "name": "Beyaz Ekmek",
+     "emoji": "🍞",
+     "qty": 1,
+     "unitPrice": 0.9,
+     "price": 0.9,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1040",
+     "name": "Sade Simit",
+     "emoji": "🥨",
+     "qty": 2,
+     "unitPrice": 0.6,
+     "price": 1.2,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1044",
+     "name": "Un Kurabiyesi",
+     "emoji": "🍪",
+     "qty": 1,
+     "unitPrice": 1.8,
+     "price": 1.8,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 3.9,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 6.39,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v1",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v1",
+    "text": "Çerkovna köyü, merkez cadde 8",
+    "note": "Camiden sonra ikinci sokak, mavi kapı",
+    "x": 39,
+    "y": 37,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c1",
+   "deliveryCode": "3520",
+   "etaMin": 60,
+   "createdAt": "2026-12-15T10:10:00.000Z",
+   "updatedAt": "2026-12-15T10:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-15T10:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-15T10:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-15T10:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-15T10:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-15T10:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-15T11:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-15T11:05:00.000Z"
+  },
+  {
+   "id": "o1081",
+   "no": "SF-1081",
+   "userId": "u1",
+   "userName": "Ayşe Demir",
+   "userPhone": "+359885550101",
+   "merchantId": "m2",
+   "merchantName": "Sofra Ev Yemekleri",
+   "merchantEmoji": "🍲",
+   "items": [
+    {
+     "itemId": "i1020",
+     "name": "Günün Menüsü",
+     "emoji": "🍱",
+     "qty": 1,
+     "unitPrice": 7.5,
+     "price": 7.5,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1017",
+     "name": "Kavurma",
+     "emoji": "🥘",
+     "qty": 1,
+     "unitPrice": 7.8,
+     "price": 7.8,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 15.3,
+   "deliveryFee": 1.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 16.79,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v0",
+   "zoneId": "zA",
+   "address": {
+    "villageId": "v0",
+    "text": "ul. Nezavisimost 21, kat 2, daire 5",
+    "note": "Marketin karşısı, yeşil kapı",
+    "x": 50,
+    "y": 50,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c2",
+   "deliveryCode": "2439",
+   "etaMin": 25,
+   "createdAt": "2026-12-15T15:10:00.000Z",
+   "updatedAt": "2026-12-15T15:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-15T15:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-15T15:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-15T15:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-15T15:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-15T15:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-15T16:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-15T16:05:00.000Z"
+  },
+  {
+   "id": "o1082",
+   "no": "SF-1082",
+   "userId": "u4",
+   "userName": "Hasan Yılmaz",
+   "userPhone": "+359885550104",
+   "merchantId": "m6",
+   "merchantName": "Sofra Market",
+   "merchantEmoji": "🛒",
+   "items": [
+    {
+     "itemId": "i1045",
+     "name": "Süt 1 L",
+     "emoji": "🥛",
+     "qty": 1,
+     "unitPrice": 1.3,
+     "price": 1.3,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1046",
+     "name": "Yumurta 10’lu",
+     "emoji": "🥚",
+     "qty": 1,
+     "unitPrice": 2.4,
+     "price": 2.4,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1049",
+     "name": "Domates 1 kg",
+     "emoji": "🍅",
+     "qty": 2,
+     "unitPrice": 2.1,
+     "price": 4.2,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1050",
+     "name": "Salatalık 1 kg",
+     "emoji": "🥒",
+     "qty": 1,
+     "unitPrice": 1.4,
+     "price": 1.4,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1053",
+     "name": "Makarna 500 g",
+     "emoji": "🍝",
+     "qty": 1,
+     "unitPrice": 0.95,
+     "price": 0.95,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 10.25,
+   "deliveryFee": 3.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 13.74,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v6",
+   "zoneId": "zC",
+   "address": {
+    "villageId": "v6",
+    "text": "Okorş köyü, okul sokak 3",
+    "note": "Muhtarlığın arkası, kırmızı çatı",
+    "x": 21,
+    "y": 24,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c1",
+   "deliveryCode": "1358",
+   "etaMin": 90,
+   "createdAt": "2026-12-15T16:10:00.000Z",
+   "updatedAt": "2026-12-15T16:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-15T16:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-15T16:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-15T16:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-15T16:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-15T16:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-15T17:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 4,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-15T17:05:00.000Z"
+  },
+  {
+   "id": "o1083",
+   "no": "SF-1083",
+   "userId": "u3",
+   "userName": "Elena Petrova",
+   "userPhone": "+359885550103",
+   "merchantId": "m9",
+   "merchantName": "Tatlı Diyarı",
+   "merchantEmoji": "🍰",
+   "items": [
+    {
+     "itemId": "i1079",
+     "name": "Profiterol",
+     "emoji": "🍫",
+     "qty": 2,
+     "unitPrice": 3.9,
+     "price": 7.8,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1080",
+     "name": "Türk Kahvesi",
+     "emoji": "☕",
+     "qty": 1,
+     "unitPrice": 1.5,
+     "price": 1.5,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 9.3,
+   "deliveryFee": 1.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 10.79,
+   "couponCode": null,
+   "paymentMethod": "card",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v0",
+   "zoneId": "zA",
+   "address": {
+    "villageId": "v0",
+    "text": "ul. Hristo Botev 12",
+    "note": "Üçüncü kat, zil çalışmıyor",
+    "x": 50,
+    "y": 50,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c3",
+   "deliveryCode": "9277",
+   "etaMin": 25,
+   "createdAt": "2026-12-15T17:10:00.000Z",
+   "updatedAt": "2026-12-15T17:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-15T17:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-15T17:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-15T17:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-15T17:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-15T17:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-15T18:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-15T18:05:00.000Z"
+  },
+  {
+   "id": "o1084",
+   "no": "SF-1084",
+   "userId": "u5",
+   "userName": "Fatma Kaya",
+   "userPhone": "+359885550105",
+   "merchantId": "m2",
+   "merchantName": "Sofra Ev Yemekleri",
+   "merchantEmoji": "🍲",
+   "items": [
+    {
+     "itemId": "i1012",
+     "name": "Mercimek Çorbası",
+     "emoji": "🍜",
+     "qty": 1,
+     "unitPrice": 2.2,
+     "price": 2.2,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1014",
+     "name": "Tavuk Sote",
+     "emoji": "🍛",
+     "qty": 1,
+     "unitPrice": 5.9,
+     "price": 5.9,
+     "options": [
+      {
+       "group": "Yanında",
+       "name": "Pilav",
+       "price": 0
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "subtotal": 8.1,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 10.59,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v2",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v2",
+    "text": "Vokil köyü, 15 numara",
+    "note": "Bakkalın yanındaki ev",
+    "x": 63,
+    "y": 39,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c1",
+   "deliveryCode": "8196",
+   "etaMin": 60,
+   "createdAt": "2026-12-14T09:10:00.000Z",
+   "updatedAt": "2026-12-14T09:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-14T09:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-14T09:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-14T09:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-14T09:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-14T09:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-14T10:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-14T10:05:00.000Z"
+  },
+  {
+   "id": "o1085",
+   "no": "SF-1085",
+   "userId": "u3",
+   "userName": "Elena Petrova",
+   "userPhone": "+359885550103",
+   "merchantId": "m1",
+   "merchantName": "Dulovo Kebap & Pide",
+   "merchantEmoji": "🥙",
+   "items": [
+    {
+     "itemId": "i1003",
+     "name": "Karışık Izgara",
+     "emoji": "🥩",
+     "qty": 1,
+     "unitPrice": 11.9,
+     "price": 11.9,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1008",
+     "name": "Ayran",
+     "emoji": "🥛",
+     "qty": 1,
+     "unitPrice": 1.2,
+     "price": 1.2,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 13.1,
+   "deliveryFee": 1.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 14.59,
+   "couponCode": null,
+   "paymentMethod": "card",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v0",
+   "zoneId": "zA",
+   "address": {
+    "villageId": "v0",
+    "text": "ul. Hristo Botev 12",
+    "note": "Üçüncü kat, zil çalışmıyor",
+    "x": 50,
+    "y": 50,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c1",
+   "deliveryCode": "7115",
+   "etaMin": 25,
+   "createdAt": "2026-12-14T10:10:00.000Z",
+   "updatedAt": "2026-12-14T10:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-14T10:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-14T10:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-14T10:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-14T10:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-14T10:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-14T11:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-14T11:05:00.000Z"
+  },
+  {
+   "id": "o1086",
+   "no": "SF-1086",
+   "userId": "u6",
+   "userName": "İbrahim Çelik",
+   "userPhone": "+359885550106",
+   "merchantId": "m4",
+   "merchantName": "Burger House",
+   "merchantEmoji": "🍔",
+   "items": [
+    {
+     "itemId": "i1032",
+     "name": "Tavuk Burger",
+     "emoji": "🍗",
+     "qty": 1,
+     "unitPrice": 4.9,
+     "price": 4.9,
+     "options": [
+      {
+       "group": "Menü Yap",
+       "name": "Sade",
+       "price": 0
+      }
+     ],
+     "note": ""
+    },
+    {
+     "itemId": "i1036",
+     "name": "Soğuk Çay",
+     "emoji": "🧊",
+     "qty": 1,
+     "unitPrice": 1.3,
+     "price": 1.3,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 6.2,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 1.24,
+   "tip": 0,
+   "total": 7.45,
+   "couponCode": "HOSGELDIN",
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v4",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v4",
+    "text": "Sekulovo köyü, çeşme mevkii 2",
+    "note": "Köy çeşmesinden sağa dönün",
+    "x": 65,
+    "y": 62,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c2",
+   "deliveryCode": "6034",
+   "etaMin": 60,
+   "createdAt": "2026-12-14T15:10:00.000Z",
+   "updatedAt": "2026-12-14T15:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-14T15:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-14T15:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-14T15:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-14T15:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-14T15:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-14T16:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 4,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-14T16:05:00.000Z"
+  },
+  {
+   "id": "o1087",
+   "no": "SF-1087",
+   "userId": "u1",
+   "userName": "Ayşe Demir",
+   "userPhone": "+359885550101",
+   "merchantId": "m6",
+   "merchantName": "Sofra Market",
+   "merchantEmoji": "🛒",
+   "items": [
+    {
+     "itemId": "i1045",
+     "name": "Süt 1 L",
+     "emoji": "🥛",
+     "qty": 2,
+     "unitPrice": 1.3,
+     "price": 2.6,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1046",
+     "name": "Yumurta 10’lu",
+     "emoji": "🥚",
+     "qty": 1,
+     "unitPrice": 2.4,
+     "price": 2.4,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1047",
+     "name": "Beyaz Peynir 400 g",
+     "emoji": "🧀",
+     "qty": 1,
+     "unitPrice": 4.2,
+     "price": 4.2,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1056",
+     "name": "Su 5 L",
+     "emoji": "💧",
+     "qty": 1,
+     "unitPrice": 1.2,
+     "price": 1.2,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1049",
+     "name": "Domates 1 kg",
+     "emoji": "🍅",
+     "qty": 1,
+     "unitPrice": 2.1,
+     "price": 2.1,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 12.5,
+   "deliveryFee": 1.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 13.99,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v0",
+   "zoneId": "zA",
+   "address": {
+    "villageId": "v0",
+    "text": "ul. Nezavisimost 21, kat 2, daire 5",
+    "note": "Marketin karşısı, yeşil kapı",
+    "x": 50,
+    "y": 50,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c2",
+   "deliveryCode": "4953",
+   "etaMin": 25,
+   "createdAt": "2026-12-14T16:10:00.000Z",
+   "updatedAt": "2026-12-14T16:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-14T16:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-14T16:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-14T16:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-14T16:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-14T16:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-14T17:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-14T17:05:00.000Z"
+  },
+  {
+   "id": "o1088",
+   "no": "SF-1088",
+   "userId": "u4",
+   "userName": "Hasan Yılmaz",
+   "userPhone": "+359885550104",
+   "merchantId": "m9",
+   "merchantName": "Tatlı Diyarı",
+   "merchantEmoji": "🍰",
+   "items": [
+    {
+     "itemId": "i1073",
+     "name": "Fıstıklı Baklava 250 g",
+     "emoji": "🥮",
+     "qty": 1,
+     "unitPrice": 5.9,
+     "price": 5.9,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1075",
+     "name": "Sütlaç",
+     "emoji": "🍮",
+     "qty": 2,
+     "unitPrice": 2.8,
+     "price": 5.6,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 11.5,
+   "deliveryFee": 3.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 14.99,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v6",
+   "zoneId": "zC",
+   "address": {
+    "villageId": "v6",
+    "text": "Okorş köyü, okul sokak 3",
+    "note": "Muhtarlığın arkası, kırmızı çatı",
+    "x": 21,
+    "y": 24,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c1",
+   "deliveryCode": "3872",
+   "etaMin": 90,
+   "createdAt": "2026-12-14T17:10:00.000Z",
+   "updatedAt": "2026-12-14T17:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-14T17:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-14T17:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-14T17:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-14T17:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-14T17:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-14T18:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-14T18:05:00.000Z"
+  },
+  {
+   "id": "o1089",
+   "no": "SF-1089",
+   "userId": "u2",
+   "userName": "Mehmet Ali",
+   "userPhone": "+359885550102",
+   "merchantId": "m8",
+   "merchantName": "Eczane Vita",
+   "merchantEmoji": "💊",
+   "items": [
+    {
+     "itemId": "i1066",
+     "name": "Vitamin C 1000 mg",
+     "emoji": "🍊",
+     "qty": 1,
+     "unitPrice": 5.9,
+     "price": 5.9,
+     "options": [],
+     "note": ""
+    },
+    {
+     "itemId": "i1068",
+     "name": "Boğaz Pastili",
+     "emoji": "🍬",
+     "qty": 1,
+     "unitPrice": 2.2,
+     "price": 2.2,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 8.1,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 10.59,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "paid",
+   "changeFor": "",
+   "status": "delivered",
+   "villageId": "v1",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v1",
+    "text": "Çerkovna köyü, merkez cadde 8",
+    "note": "Camiden sonra ikinci sokak, mavi kapı",
+    "x": 39,
+    "y": 37,
+    "label": "Ev"
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": null,
+   "departTime": null,
+   "courierId": "c3",
+   "deliveryCode": "2791",
+   "etaMin": 60,
+   "createdAt": "2026-12-14T17:10:00.000Z",
+   "updatedAt": "2026-12-14T17:10:00.000Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-14T17:10:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "accepted",
+     "at": "2026-12-14T17:12:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "preparing",
+     "at": "2026-12-14T17:16:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "ready",
+     "at": "2026-12-14T17:32:00.000Z",
+     "by": "Sistem"
+    },
+    {
+     "status": "onway",
+     "at": "2026-12-14T17:38:00.000Z",
+     "by": "Kurye"
+    },
+    {
+     "status": "delivered",
+     "at": "2026-12-14T18:05:00.000Z",
+     "by": "Kurye"
+    }
+   ],
+   "rating": 5,
+   "review": "",
+   "courierRating": 5,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0,
+   "deliveredAt": "2026-12-14T18:05:00.000Z"
+  },
+  {
+   "id": "o1091",
+   "no": "SF-1091",
+   "userId": "u101",
+   "userName": "Yeni Müşteri",
+   "userPhone": "+359893928981",
+   "merchantId": "m5",
+   "merchantName": "Fırın Zlaten Klas",
+   "merchantEmoji": "🥖",
+   "items": [
+    {
+     "itemId": "i1037",
+     "name": "Beyaz Ekmek",
+     "emoji": "🍞",
+     "qty": 13,
+     "unitPrice": 0.9,
+     "price": 11.7,
+     "options": [],
+     "note": ""
+    }
+   ],
+   "subtotal": 11.7,
+   "deliveryFee": 2.49,
+   "deliveryDiscount": 0,
+   "discount": 0,
+   "tip": 0,
+   "total": 14.19,
+   "couponCode": null,
+   "paymentMethod": "cash",
+   "paymentStatus": "pending",
+   "changeFor": "",
+   "status": "new",
+   "villageId": "v1",
+   "zoneId": "zB",
+   "address": {
+    "villageId": "v1",
+    "text": "İska nomer 5",
+    "note": "",
+    "label": "Ev",
+    "x": 39,
+    "y": 37
+   },
+   "note": "",
+   "deliveryPref": "ring",
+   "deliveryMode": "home",
+   "source": "app",
+   "runId": "r4",
+   "departTime": "18:30",
+   "courierId": "c2",
+   "deliveryCode": "9954",
+   "etaMin": 60,
+   "createdAt": "2026-12-20T07:07:15.130Z",
+   "updatedAt": "2026-12-20T07:07:15.130Z",
+   "timeline": [
+    {
+     "status": "new",
+     "at": "2026-12-20T07:07:15.130Z",
+     "by": "Müşteri"
+    }
+   ],
+   "rating": null,
+   "review": null,
+   "courierRating": null,
+   "issue": null,
+   "cancelReason": null,
+   "compensation": 0
+  }
+ ],
+ "handovers": [
+  {
+   "id": "h1001",
+   "no": "NT-1001",
+   "merchantId": "m5",
+   "merchantName": "Fırın Zlaten Klas",
+   "merchantEmoji": "🥖",
+   "orderIds": [
+    "o1048",
+    "o1052",
+    "o1063",
+    "o1069",
+    "o1080"
+   ],
+   "ordersCount": 5,
+   "cashCollected": 30.05,
+   "sales": 18.6,
+   "commissionRate": 8,
+   "commission": 1.49,
+   "amount": 17.11,
+   "status": "offered",
+   "createdAt": "2026-12-19T23:29:47.799Z",
+   "offeredAt": "2026-12-19T23:29:47.799Z",
+   "confirmedAt": null,
+   "disputedAt": null,
+   "method": "cash",
+   "custom": false,
+   "signerName": null,
+   "signature": null,
+   "note": "",
+   "disputeNote": "",
+   "createdBy": "Selin Aydın"
+  },
+  {
+   "id": "h1002",
+   "no": "NT-1002",
+   "merchantId": "m1",
+   "merchantName": "Dulovo Kebap & Pide",
+   "merchantEmoji": "🥙",
+   "orderIds": [
+    "o1058",
+    "o1061",
+    "o1067",
+    "o1078"
+   ],
+   "ordersCount": 4,
+   "cashCollected": 59.16,
+   "sales": 49.2,
+   "commissionRate": 12,
+   "commission": 5.9,
+   "amount": 43.3,
+   "status": "confirmed",
+   "createdAt": "2026-12-18T23:54:47.799Z",
+   "offeredAt": "2026-12-18T23:54:47.799Z",
+   "confirmedAt": "2026-12-19T02:18:47.799Z",
+   "disputedAt": null,
+   "method": "cash",
+   "custom": false,
+   "signerName": "Kadir Öztürk",
+   "signature": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22120%22%20viewBox%3D%220%200%20320%20120%22%3E%3Cpath%20d%3D%22M18%2084%20C%2036%2022%2C%2058%20104%2C%2086%2062%20S%20128%2018%2C%20156%2070%20S%20204%2096%2C%20232%2044%20S%20276%2030%2C%20304%2058%22%20fill%3D%22none%22%20stroke%3D%22%231F1B16%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M40%2098%20C%20110%2086%2C%20200%20104%2C%20286%2088%22%20fill%3D%22none%22%20stroke%3D%22%231F1B16%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.7%22%2F%3E%3C%2Fsvg%3E",
+   "note": "Elden teslim alındı, teşekkürler.",
+   "disputeNote": "",
+   "createdBy": "Selin Aydın"
+  },
+  {
+   "id": "h1003",
+   "no": "NT-1003",
+   "merchantId": "m3",
+   "merchantName": "Bella Pizza",
+   "merchantEmoji": "🍕",
+   "orderIds": [
+    "o1054",
+    "o1065",
+    "o1079"
+   ],
+   "ordersCount": 3,
+   "cashCollected": 36.57,
+   "sales": 31.1,
+   "commissionRate": 12,
+   "commission": 3.73,
+   "amount": 27.37,
+   "status": "offered",
+   "createdAt": "2026-12-19T22:44:47.799Z",
+   "offeredAt": "2026-12-19T22:44:47.799Z",
+   "confirmedAt": null,
+   "disputedAt": null,
+   "method": "card",
+   "custom": false,
+   "signerName": null,
+   "signature": null,
+   "note": "Kart harcamaları uygulama hesabınıza aktarıldı. Onayınız bekleniyor.",
+   "disputeNote": "",
+   "createdBy": "Selin Aydın"
+  },
+  {
+   "id": "h1004",
+   "no": "NT-1004",
+   "merchantId": "m9",
+   "merchantName": "Tatlı Diyarı",
+   "merchantEmoji": "🍰",
+   "orderIds": [
+    "o1053",
+    "o1060",
+    "o1083"
+   ],
+   "ordersCount": 3,
+   "cashCollected": 31.17,
+   "sales": 26.7,
+   "commissionRate": 12,
+   "commission": 3.2,
+   "amount": 23.5,
+   "status": "confirmed",
+   "createdAt": "2026-12-18T23:54:47.799Z",
+   "offeredAt": "2026-12-18T23:54:47.799Z",
+   "confirmedAt": "2026-12-19T01:49:59.799Z",
+   "disputedAt": null,
+   "method": "card",
+   "custom": false,
+   "signerName": "Zeynep Kaya",
+   "signature": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22120%22%20viewBox%3D%220%200%20320%20120%22%3E%3Cpath%20d%3D%22M18%2084%20C%2036%2022%2C%2058%20104%2C%2086%2062%20S%20128%2018%2C%20156%2070%20S%20204%2096%2C%20232%2044%20S%20276%2030%2C%20304%2058%22%20fill%3D%22none%22%20stroke%3D%22%231F1B16%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M40%2098%20C%20110%2086%2C%20200%20104%2C%20286%2088%22%20fill%3D%22none%22%20stroke%3D%22%231F1B16%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.7%22%2F%3E%3C%2Fsvg%3E",
+   "note": "Hesabıma aktarıldı, onaylıyorum.",
+   "disputeNote": "",
+   "createdBy": "Selin Aydın"
+  }
+ ],
+ "accountTx": [
+  {
+   "id": "tx2",
+   "merchantId": "m9",
+   "merchantName": "Tatlı Diyarı",
+   "amount": 23.5,
+   "type": "card_payout",
+   "handoverId": "h1004",
+   "handoverNo": "NT-1004",
+   "at": "2026-12-18T23:54:47.799Z",
+   "note": "Hesabıma aktarıldı, onaylıyorum."
+  },
+  {
+   "id": "tx1",
+   "merchantId": "m3",
+   "merchantName": "Bella Pizza",
+   "amount": 27.37,
+   "type": "card_payout",
+   "handoverId": "h1003",
+   "handoverNo": "NT-1003",
+   "at": "2026-12-19T22:44:47.799Z",
+   "note": "Kart harcamaları uygulama hesabınıza aktarıldı. Onayınız bekleniyor."
+  }
+ ],
+ "tickets": [
+  {
+   "id": "t1",
+   "orderId": "o1086",
+   "userId": "u3",
+   "userName": "Elena Petrova",
+   "subject": "Pizza kenarları kuru geldi",
+   "category": "Yemek kalitesi",
+   "priority": "normal",
+   "status": "open",
+   "createdAt": "2026-12-19T23:04:47.799Z",
+   "updatedAt": "2026-12-19T23:34:47.799Z",
+   "messages": [
+    {
+     "from": "customer",
+     "text": "Merhaba, siparişimdeki pizzanın kenarları biraz kuru ve soğuktu. Kontrol edebilir misiniz?",
+     "at": "2026-12-19T23:04:47.799Z"
+    },
+    {
+     "from": "support",
+     "text": "Merhaba Elena Hanım, yaşadığınız durum için çok üzgünüz. İşletmeyle görüşüyoruz, kısa süre içinde dönüş yapacağız.",
+     "at": "2026-12-19T23:34:47.799Z"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "orderId": null,
+   "userId": "u2",
+   "userName": "Mehmet Ali",
+   "subject": "Çerkovna teslimat saati",
+   "category": "Teslimat",
+   "priority": "low",
+   "status": "closed",
+   "createdAt": "2026-12-18T23:54:47.799Z",
+   "updatedAt": "2026-12-18T23:54:47.799Z",
+   "messages": [
+    {
+     "from": "customer",
+     "text": "Akşam turu kaçta Çerkovna’ya ulaşıyor?",
+     "at": "2026-12-18T23:54:47.799Z"
+    },
+    {
+     "from": "support",
+     "text": "18:30 turu köylere yaklaşık 19:00-19:15 arasında ulaşıyor. İyi günler dileriz!",
+     "at": "2026-12-18T23:54:47.799Z"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "orderId": "o1045",
+   "userId": "u1",
+   "userName": "Ayşe Demir",
+   "subject": "Eksik ürün: Ayran gelmedi",
+   "category": "Eksik ürün",
+   "priority": "high",
+   "status": "closed",
+   "createdAt": "2026-12-19T23:39:47.799Z",
+   "updatedAt": "2026-12-20T07:05:11.362Z",
+   "messages": [
+    {
+     "from": "customer",
+     "text": "Siparişimde ayran yoktu, sepette görünüyordu.",
+     "at": "2026-12-19T23:39:47.799Z"
+    }
+   ]
+  }
+ ],
+ "notifications": [
+  {
+   "id": "n1",
+   "title": {
+    "tr": "🎉 Hoş geldin! İlk siparişine %20 indirim",
+    "bg": "🎉 Добре дошъл! 20% отстъпка за първата поръчка",
+    "en": "🎉 Welcome! 20% off your first order"
+   },
+   "body": {
+    "tr": "HOSGELDIN kuponu hesabına tanımlandı. Min. sepet 8 €.",
+    "bg": "Купонът HOSGELDIN е добавен в профила ти. Мин. 8 €.",
+    "en": "HOSGELDIN coupon added to your account. Min. €8."
+   },
+   "audience": "all",
+   "channel": "app",
+   "type": "promo",
+   "at": "2026-12-16T23:54:47.799Z",
+   "sent": 1284,
+   "opened": 712,
+   "clicked": 318
+  },
+  {
+   "id": "n2",
+   "title": {
+    "tr": "❄️ Kış modu hazır: Olumsuz havada turlar gecikebilir",
+    "bg": "❄️ Зимен режим: При лошо време туровете може да закъснеят",
+    "en": "❄️ Winter mode: Runs may be delayed in bad weather"
+   },
+   "body": {
+    "tr": "Kar yağışı durumunda uygulamadan anlık bilgilendirme yapılacaktır.",
+    "bg": "При снеговалеж ще получите информация в приложението.",
+    "en": "You will be notified in the app during snowfall."
+   },
+   "audience": "all",
+   "channel": "push",
+   "type": "info",
+   "at": "2026-12-18T23:54:47.799Z",
+   "sent": 1284,
+   "opened": 590,
+   "clicked": 96
+  },
+  {
+   "id": "n3",
+   "title": {
+    "tr": "🍕 Joker fırsatı başladı!",
+    "bg": "🍕 Джокер офертата започна!",
+    "en": "🍕 Joker deal is live!"
+   },
+   "body": {
+    "tr": "Bella Pizza’da %15 indirim, sadece 3 saat.",
+    "bg": "15% отстъпка в Bella Pizza, само 3 часа.",
+    "en": "15% off at Bella Pizza for 3 hours only."
+   },
+   "audience": "all",
+   "channel": "push",
+   "type": "promo",
+   "at": "2026-12-19T23:29:47.799Z",
+   "sent": 940,
+   "opened": 401,
+   "clicked": 152
+  }
+ ],
+ "waitlist": [
+  {
+   "id": "w1",
+   "villageName": "Kozyak",
+   "name": "Ali Osman",
+   "phone": "+359885550201",
+   "note": "Haftada 2 kez sipariş vermek istiyoruz",
+   "at": "2026-12-15T23:54:47.799Z"
+  },
+  {
+   "id": "w2",
+   "villageName": "Kozyak",
+   "name": "Zeynep M.",
+   "phone": "+359885550202",
+   "note": "",
+   "at": "2026-12-16T23:54:47.799Z"
+  },
+  {
+   "id": "w3",
+   "villageName": "Sokol",
+   "name": "Georgi D.",
+   "phone": "+359885550203",
+   "note": "Market siparişi için",
+   "at": "2026-12-18T23:54:47.799Z"
+  }
+ ],
+ "banners": [
+  {
+   "id": "b1",
+   "title": {
+    "tr": "İlk siparişe %20 indirim",
+    "bg": "20% отстъпка за първата поръчка",
+    "en": "20% off your first order"
+   },
+   "subtitle": {
+    "tr": "HOSGELDIN kodu ile - en fazla 4 €",
+    "bg": "С код HOSGELDIN - до 4 €",
+    "en": "With code HOSGELDIN - up to €4"
+   },
+   "emoji": "🎁",
+   "color": [
+    "#E8590C",
+    "#F59E0B"
+   ],
+   "active": true,
+   "code": "HOSGELDIN"
+  },
+  {
+   "id": "b2",
+   "title": {
+    "tr": "Salı günleri Çerkovna’ya teslimat ücretsiz",
+    "bg": "Вторник: безплатна доставка до Черковна",
+    "en": "Tuesdays: free delivery to Cherkovna"
+   },
+   "subtitle": {
+    "tr": "KOYGUNU kodu - min. sepet 8 €",
+    "bg": "Код KOYGUNU - мин. 8 €",
+    "en": "Code KOYGUNU - min. €8"
+   },
+   "emoji": "🚚",
+   "color": [
+    "#2B6B4F",
+    "#10B981"
+   ],
+   "active": true,
+   "code": "KOYGUNU"
+  },
+  {
+   "id": "b3",
+   "title": {
+    "tr": "50 € üzeri siparişlerde teslimat bedava",
+    "bg": "Безплатна доставка при поръчка над 50 €",
+    "en": "Free delivery on orders over €50"
+   },
+   "subtitle": {
+    "tr": "Ekstra kod gerekmez, otomatik uygulanır",
+    "bg": "Без код - автоматично",
+    "en": "No code needed - applied automatically"
+   },
+   "emoji": "🛍️",
+   "color": [
+    "#7C5CFC",
+    "#EC4899"
+   ],
+   "active": true,
+   "code": null
+  }
+ ],
+ "adminUsers": [
+  {
+   "id": "ad1",
+   "name": "Selin Aydın",
+   "email": "admin@sofra.bg",
+   "password": "sofra2026",
+   "role": "superadmin",
+   "title": "Süper Admin",
+   "twoFA": true,
+   "lastLogin": "2026-12-20T07:03:55.731Z"
+  },
+  {
+   "id": "ad2",
+   "name": "Merve Koç",
+   "email": "operator@sofra.bg",
+   "password": "sofra2026",
+   "role": "operator",
+   "title": "Operatör",
+   "twoFA": false,
+   "lastLogin": "2026-12-19T18:54:47.799Z"
+  },
+  {
+   "id": "ad3",
+   "name": "Deniz Arslan",
+   "email": "finans@sofra.bg",
+   "password": "sofra2026",
+   "role": "finance",
+   "title": "Finans",
+   "twoFA": true,
+   "lastLogin": "2026-12-18T23:54:47.799Z"
+  },
+  {
+   "id": "ad4",
+   "name": "Burak Şen",
+   "email": "pazarlama@sofra.bg",
+   "password": "sofra2026",
+   "role": "marketing",
+   "title": "Pazarlama",
+   "twoFA": false,
+   "lastLogin": "2026-12-17T23:54:47.799Z"
+  }
+ ],
+ "roleDefs": {
+  "superadmin": {
+   "label": "Süper Admin",
+   "perms": [
+    "*"
+   ]
+  },
+  "operator": {
+   "label": "Operatör",
+   "perms": [
+    "dashboard",
+    "dispatch",
+    "orders",
+    "operator",
+    "customers",
+    "support",
+    "couriers.view",
+    "merchants.view"
+   ]
+  },
+  "finance": {
+   "label": "Finans",
+   "perms": [
+    "dashboard",
+    "finance",
+    "reports",
+    "orders.view",
+    "merchants.view",
+    "coupons.view"
+   ]
+  },
+  "marketing": {
+   "label": "Pazarlama",
+   "perms": [
+    "dashboard",
+    "campaigns",
+    "content",
+    "notifications",
+    "reports",
+    "customers.view"
+   ]
+  }
+ },
+ "auditLog": [
+  {
+   "id": "au102",
+   "at": "2026-12-20T07:05:11.362Z",
+   "user": "Selin Aydın",
+   "role": "Süper Admin",
+   "action": "Destek bileti yanıtlandı",
+   "entity": "Eksik ürün: Ayran gelmedi",
+   "detail": "Durum: closed",
+   "ip": "127.0.0.1"
+  },
+  {
+   "id": "au101",
+   "at": "2026-12-20T07:03:55.731Z",
+   "user": "Selin Aydın",
+   "role": "Süper Admin",
+   "action": "Yönetici girişi",
+   "entity": "admin@sofra.bg",
+   "detail": "2FA doğrulandı - Yeni oturum açıldı",
+   "ip": "127.0.0.1"
+  },
+  {
+   "id": "au1",
+   "at": "2026-12-19T23:14:47.799Z",
+   "user": "Selin Aydın",
+   "role": "Süper Admin",
+   "action": "Joker kampanyası yayınlandı",
+   "entity": "JOKER15",
+   "detail": "Bella Pizza - %15, min. 10 €, 3 saat geçerli",
+   "ip": "88.214.10.4"
+  },
+  {
+   "id": "au2",
+   "at": "2026-12-19T22:24:47.799Z",
+   "user": "Merve Koç",
+   "role": "Operatör",
+   "action": "Telefon siparişi oluşturuldu",
+   "entity": "SF-1046",
+   "detail": "Kaynak: Telefon - İbrahim Çelik",
+   "ip": "88.214.10.9"
+  },
+  {
+   "id": "au3",
+   "at": "2026-12-18T23:54:47.799Z",
+   "user": "Deniz Arslan",
+   "role": "Finans",
+   "action": "Hakediş ödemesi onaylandı",
+   "entity": "Dönem 08-14 Aralık",
+   "detail": "8 işletme - toplam 1.842,60 €",
+   "ip": "88.214.10.12"
+  },
+  {
+   "id": "au4",
+   "at": "2026-12-18T23:54:47.799Z",
+   "user": "Selin Aydın",
+   "role": "Süper Admin",
+   "action": "İşletme askıya alındı",
+   "entity": "Nehir Balıkçısı",
+   "detail": "Başvuru belgeleri eksik",
+   "ip": "88.214.10.4"
+  }
+ ],
+ "settings": {
+  "company": "Sofra Delivery EOOD",
+  "currency": "EUR",
+  "serviceFee": 0,
+  "freeDeliveryThreshold": 50,
+  "pointsPerEuro": 2,
+  "supportPhone": "+359 86 421 000",
+  "supportHours": "09:00 - 22:00",
+  "crisis": {
+   "active": false,
+   "zoneIds": [],
+   "message": ""
+  },
+  "features": {
+   "loyalty": true,
+   "joker": true,
+   "cardPayment": true,
+   "mixedCart": false,
+   "tip": true,
+   "review": true,
+   "waitlist": true
+  },
+  "joker": {
+   "active": true,
+   "code": "JOKER15",
+   "merchantId": "m3",
+   "percent": 15,
+   "maxDiscount": 3,
+   "minOrder": 10,
+   "minRemaining": 8,
+   "endsAt": "2026-12-20T02:54:47.799Z",
+   "title": {
+    "tr": "Joker: Bella Pizza’da %15",
+    "bg": "Джокер: 15% в Bella Pizza",
+    "en": "Joker: 15% off at Bella Pizza"
+   }
+  },
+  "prepayDiscount": 0
+ },
+ "sessions": {
+  "013e299d1bbdf79a6f7207ac74389a63a26fffd2a8b62812": {
+   "userId": "ad1",
+   "at": 1797750235731
+  }
+ },
+ "partnerSessions": {},
+ "jokerDefs": []
+}

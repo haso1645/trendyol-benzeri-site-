@@ -1,0 +1,21 @@
+{
+  "name": "SOFRA İşletme — Sipariş, Menü, Hakediş",
+  "short_name": "SOFRA İşletme",
+  "description": "İşletme sahipleri için sipariş yönetimi, menü düzenleme ve nakit teslim imza uygulaması.",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "/business/",
+  "scope": "/business/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#FFF8F0",
+  "theme_color": "#2B6B4F",
+  "categories": ["business", "food", "productivity"],
+  "icons": [
+    { "src": "/shared/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/shared/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/shared/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/shared/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

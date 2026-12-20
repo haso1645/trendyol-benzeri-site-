@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no, maximum-scale=1">
+  <title>SOFRA — Dulovo'nun sofrası, kapınızda</title>
+  <meta name="theme-color" content="#E8590C">
+  <meta name="description" content="Dulovo ve çevre köyler için yemek, market, fırın ve daha fazlası. Sipariş ver, kapına gelsin.">
+  <link rel="manifest" href="/app/manifest.webmanifest">
+  <link rel="icon" type="image/png" href="/shared/icons/favicon.png">
+  <link rel="apple-touch-icon" href="/shared/icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="SOFRA">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/shared/base.css">
+  <link rel="stylesheet" href="/shared/map.css">
+  <link rel="stylesheet" href="/app/app.css">
+</head>
+<body>
+  <div class="stage">
+    <div class="device">
+      <div class="device-screen" id="deviceScreen">
+        <!-- Masaustu onizlemede telefonun sahte durum cubugu -->
+        <div class="fake-status" id="fakeStatus" aria-hidden="true">
+          <span id="fakeClock">21:00</span>
+          <span class="fake-notch"></span>
+          <span class="fake-icons">
+            <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+            <svg width="16" height="11" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1 4.2a10 10 0 0 1 14 0M3.4 6.7a6.4 6.4 0 0 1 9.2 0M5.9 9.1a2.9 2.9 0 0 1 4.2 0"/></svg>
+            <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.7" y="0.7" width="21" height="10.6" rx="3.2" stroke="currentColor" stroke-width="1.2" opacity=".45"/><rect x="2.5" y="2.5" width="14" height="7" rx="1.8" fill="currentColor"/><path d="M23.2 4v4a2 2 0 0 0 0-4z" fill="currentColor" opacity=".5"/></svg>
+          </span>
+        </div>
+
+        <div id="app">
+          <main id="screens" aria-live="polite"></main>
+          <nav id="tabbar" aria-label="Ana gezinme"></nav>
+        </div>
+        <div id="sheetRoot"></div>
+        <div id="bannerRoot"></div>
+
+        <!-- Acilis ekrani (splash) -->
+        <div id="splash" aria-hidden="true">
+          <div class="splash-bg"></div>
+          <div class="splash-in">
+            <div class="splash-logo" id="splashLogo"></div>
+            <div class="splash-name">SOFRA</div>
+            <div class="splash-tag" id="splashTag">Dulovo'nun sofrası, kapınızda</div>
+            <div class="splash-loader"><span></span><span></span><span></span></div>
+          </div>
+          <div class="splash-foot">Дулово · Dulovo · Silistra</div>
+        </div>
+      </div>
+    </div>
+    <div class="stage-note" id="stageNote">
+      <b>SOFRA Müşteri Uygulaması</b>
+      <span>Telefonda tam ekran native uygulama gibi çalışır · Tarayıcı menüsünden “Ana ekrana ekle” ile yükleyebilirsiniz</span>
+    </div>
+  </div>
+
+  <script src="/shared/ui.js"></script>
+  <script src="/shared/map.js"></script>
+  <script src="/app/i18n.js"></script>
+  <script src="/app/js/core.js"></script>
+  <script src="/app/js/home.js"></script>
+  <script src="/app/js/orders.js"></script>
+  <script src="/app/js/account.js"></script>
+</body>
+</html>

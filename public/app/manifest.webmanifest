@@ -1,0 +1,25 @@
+{
+  "name": "SOFRA — Yemek & Market",
+  "short_name": "SOFRA",
+  "description": "Dulovo ve çevre köyler için yemek, market, fırın ve daha fazlası. Sipariş ver, kapına gelsin.",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "/app/",
+  "scope": "/app/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#FFF8F0",
+  "theme_color": "#E8590C",
+  "categories": ["food", "shopping", "lifestyle"],
+  "icons": [
+    { "src": "/shared/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/shared/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/shared/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/shared/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Siparişlerim", "short_name": "Siparişler", "url": "/app/#orders", "icons": [{ "src": "/shared/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Kuponlarım", "short_name": "Kuponlar", "url": "/app/#coupons", "icons": [{ "src": "/shared/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

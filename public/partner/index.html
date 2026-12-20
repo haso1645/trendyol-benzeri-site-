@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#14201B">
+  <title>SOFRA İşletme Paneli</title>
+  <link rel="icon" type="image/png" href="/shared/icons/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/shared/base.css">
+  <link rel="stylesheet" href="/partner/partner.css">
+</head>
+<body>
+  <div id="login-root"></div>
+
+  <div id="app-root" class="app" hidden>
+    <aside id="sidebar" class="sidebar" aria-label="İşletme menüsü"></aside>
+    <div class="sidebar-scrim" data-p="close-sidebar"></div>
+    <div class="main">
+      <header id="topbar" class="topbar"></header>
+      <main id="view" class="view" aria-live="polite"></main>
+      <footer class="pfoot" id="pfoot"></footer>
+    </div>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="ring-root"></div>
+  <div id="print-area" aria-hidden="true"></div>
+
+  <script src="/shared/ui.js"></script>
+  <script src="/partner/js/charts.js"></script>
+  <script src="/partner/js/core.js"></script>
+  <script src="/partner/js/view-orders.js"></script>
+  <script src="/partner/js/view-menu.js"></script>
+  <script src="/partner/js/view-profile.js"></script>
+  <script src="/partner/js/view-handovers.js"></script>
+  <script src="/partner/js/app.js"></script>
+</body>
+</html>

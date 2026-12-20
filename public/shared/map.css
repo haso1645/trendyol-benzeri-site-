@@ -1,0 +1,58 @@
+/* SOFRA gercek harita bileseni (OpenStreetMap / Esri / CARTO karolari; kutuphane gerekmez) */
+.sfmap { position: absolute; inset: 0; overflow: hidden; background: #E9E3D7; user-select: none; -webkit-user-select: none; touch-action: none; cursor: grab; font-family: var(--font, 'Inter', 'Segoe UI', Arial, sans-serif); }
+.sfmap.grabbing { cursor: grabbing; }
+.sfmap.sfmap-static { cursor: default; }
+.sfmap-layer, .sfmap-markers, .sfmap-svg { position: absolute; inset: 0; }
+.sfmap-markers { pointer-events: none; z-index: 5; }
+.sfmap-svg { pointer-events: none; z-index: 4; overflow: visible; }
+.sfmap-tile { position: absolute; width: 256px; height: 256px; pointer-events: none; user-select: none; -webkit-user-drag: none; display: block; }
+.sfmap-tile.err { visibility: hidden; }
+.sfmap[data-tiles="sat"] { background: #2B3A2E; }
+.sfmap[data-tiles="dark"] { background: #16181D; }
+.sfmap-fallback { position: absolute; inset: 0; z-index: 3; display: none; background:
+    radial-gradient(circle at 30% 25%, rgba(255,255,255,.55), transparent 45%),
+    radial-gradient(circle at 75% 70%, rgba(120,160,120,.25), transparent 50%),
+    repeating-linear-gradient(0deg, rgba(120,100,70,.09) 0 1px, transparent 1px 46px),
+    repeating-linear-gradient(90deg, rgba(120,100,70,.09) 0 1px, transparent 1px 46px),
+    #EAE4D8; }
+.sfmap-fallback.show { display: block; }
+.sfmap-fallback span { position: absolute; left: 50%; top: 12px; transform: translateX(-50%); background: rgba(25,20,16,.78); color: #FFF8F0; font-size: 11.5px; font-weight: 700; padding: 5px 10px; border-radius: 999px; white-space: nowrap; }
+.sfmap-attr { position: absolute; right: 0; bottom: 0; z-index: 6; font-size: 10px; line-height: 1; padding: 3px 6px; background: rgba(255,255,255,.78); color: #4A443D; border-top-left-radius: 8px; pointer-events: none; letter-spacing: .1px; }
+.sfmap[data-tiles="sat"] .sfmap-attr, .sfmap[data-tiles="dark"] .sfmap-attr { background: rgba(15,15,18,.62); color: #DDD6CC; }
+
+/* Isaretciler */
+.sfmap-marker { position: absolute; left: 0; top: 0; width: 0; height: 0; will-change: transform; transition: transform .8s linear; z-index: 2; pointer-events: none; }
+.sfmap-marker.no-anim, .sfmap-markers.no-anim .sfmap-marker { transition: none !important; }
+.sfmap-marker[style*="hidden"] { pointer-events: none; }
+.sfmap-marker > .sfm { position: absolute; left: 0; top: 0; pointer-events: auto; }
+.sfmap-marker.clickable > .sfm { cursor: pointer; }
+
+/* Tutamak (pin) */
+.sfm-pin { transform: translate(-50%, -100%); display: flex; flex-direction: column; align-items: center; filter: drop-shadow(0 4px 6px rgba(0, 0, 0, .32)); }
+.sfm-pin .sfm-pin-body { width: 30px; height: 30px; border-radius: 50% 50% 50% 4px; transform: rotate(-45deg); display: grid; place-items: center; border: 2.5px solid #fff; background: var(--pin, #E8590C); }
+.sfm-pin .sfm-pin-body > span { transform: rotate(45deg); font-size: 14px; line-height: 1; display: grid; place-items: center; color: #fff; }
+.sfm-pin .sfm-pin-body .ic { width: 15px; height: 15px; }
+.sfm-pin .sfm-pin-label { margin-top: 3px; font-size: 10px; font-weight: 800; background: rgba(25, 20, 16, .82); color: #FFF8F0; padding: 2px 6px; border-radius: 6px; white-space: nowrap; max-width: 130px; overflow: hidden; text-overflow: ellipsis; }
+
+/* Yuvarlak nokta */
+.sfm-dot { transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.sfm-dot .sfm-dot-body { width: 14px; height: 14px; border-radius: 50%; background: var(--pin, #E8590C); border: 2.5px solid #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, .35); }
+.sfm-dot .sfm-pin-label { font-size: 10px; font-weight: 800; color: #2A241E; background: rgba(255, 252, 247, .88); padding: 1px 5px; border-radius: 5px; white-space: nowrap; box-shadow: 0 1px 3px rgba(0, 0, 0, .18); }
+
+/* Kurye isaretcisi */
+.sfm-courier { transform: translate(-50%, -50%); width: 38px; height: 38px; display: grid; place-items: center; }
+.sfm-courier .sfm-courier-body { width: 30px; height: 30px; border-radius: 50%; background: var(--pin, #E8590C); border: 3px solid #fff; display: grid; place-items: center; color: #fff; box-shadow: 0 3px 10px rgba(0, 0, 0, .4); position: relative; z-index: 1; }
+.sfm-courier .sfm-courier-body .ic { width: 16px; height: 16px; }
+.sfm-courier::before { content: ''; position: absolute; inset: 2px; border-radius: 50%; border: 2px solid var(--pin, #E8590C); opacity: .7; animation: sfm-pulse 1.8s ease-out infinite; }
+.sfm-courier .sfm-pin-label { position: absolute; top: 34px; left: 50%; transform: translateX(-50%); font-size: 10px; font-weight: 800; background: rgba(25, 20, 16, .85); color: #FFF8F0; padding: 2px 6px; border-radius: 6px; white-space: nowrap; }
+.sfmap-marker.moving .sfm-courier .sfm-courier-body { animation: none; }
+@keyframes sfm-pulse { 0% { transform: scale(.85); opacity: .85; } 100% { transform: scale(1.9); opacity: 0; } }
+
+/* Siparis isigi (nabiz) */
+.sfm-order { transform: translate(-50%, -50%); }
+.sfm-order .sfm-order-body { width: 26px; height: 26px; border-radius: 50%; background: var(--pin, #E8590C); border: 2.5px solid #fff; display: grid; place-items: center; color: #fff; font-size: 12px; font-weight: 900; box-shadow: 0 3px 8px rgba(0, 0, 0, .35); }
+.sfm-order.pulse .sfm-order-body::after { content: ''; position: absolute; inset: -7px; border-radius: 50%; border: 2.5px solid var(--pin, #E8590C); animation: sfm-ring 1.6s ease-out infinite; }
+.sfm-order .sfm-order-body { position: relative; }
+
+/* Ozel HTML icerikli isaretci (rozet, etiket vb.) */
+.sfm-html { transform: translate(-50%, -50%); }

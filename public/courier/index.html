@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>SOFRA Kurye</title>
+  <meta name="theme-color" content="#E8590C">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="SOFRA Kurye">
+  <meta name="description" content="SOFRA Kurye - Dulovo ve çevre köyler için teslimat uygulaması">
+  <link rel="manifest" href="/courier/manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="/shared/icons/icon.svg">
+  <link rel="apple-touch-icon" href="/shared/icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/shared/base.css">
+  <link rel="stylesheet" href="/shared/map.css">
+  <link rel="stylesheet" href="/courier/courier.css">
+</head>
+<body class="courier-body">
+
+  <!-- Acilis ekrani (splash) -->
+  <div id="splash" class="splash" aria-hidden="true">
+    <div class="splash-glow g1"></div>
+    <div class="splash-glow g2"></div>
+    <div class="splash-logo" id="splashLogo"></div>
+    <div class="splash-name">SOFRA <span>Kurye</span></div>
+    <div class="splash-tag">Dulovo • Teslimat</div>
+    <div class="splash-loader"><span></span></div>
+  </div>
+
+  <div class="stage">
+    <div class="device">
+      <div class="device-screen">
+        <div class="island" aria-hidden="true"></div>
+        <div class="device-statusbar" aria-hidden="true">
+          <span id="fakeClock">09:41</span>
+          <span class="dsb-icons">
+            <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+            <svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 10.8 5.4 8.6a3 3 0 0 1 4.2 0zM3.3 6.5a6 6 0 0 1 8.4 0l1.3-1.4a8 8 0 0 0-11 0zM.6 3.8a10 10 0 0 1 13.8 0L15.7 2.4a12 12 0 0 0-16.4 0z"/></svg>
+            <span class="dsb-batt"><i></i></span>
+          </span>
+        </div>
+
+        <!-- Giris ekrani -->
+        <div id="loginView" class="login-view"></div>
+
+        <!-- Ana uygulama kabugu -->
+        <div id="appShell" class="app-shell">
+          <div class="panels" id="panels">
+            <section class="tab-panel" data-panel="tasks" id="panelTasks"></section>
+            <section class="tab-panel" data-panel="map" id="panelMap"></section>
+            <section class="tab-panel" data-panel="earn" id="panelEarn"></section>
+            <section class="tab-panel" data-panel="profile" id="panelProfile"></section>
+          </div>
+          <nav class="tabbar" id="tabbar" aria-label="Ana gezinme"></nav>
+        </div>
+
+        <div id="bannerLayer" class="banner-layer" aria-live="polite"></div>
+        <div id="sheetLayer" class="sheet-layer"></div>
+        <div id="fxLayer" class="fx-layer" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/shared/ui.js"></script>
+  <script src="/shared/map.js"></script>
+  <script src="/courier/courier-i18n.js"></script>
+  <script src="/courier/courier.js"></script>
+</body>
+</html>

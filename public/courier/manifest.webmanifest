@@ -1,0 +1,26 @@
+{
+  "name": "SOFRA Kurye",
+  "short_name": "SOFRA Kurye",
+  "description": "SOFRA Kurye - Dulovo ve çevre köyler için teslimat uygulaması",
+  "lang": "tr",
+  "dir": "ltr",
+  "id": "/courier/",
+  "start_url": "/courier/",
+  "scope": "/courier/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "theme_color": "#E8590C",
+  "background_color": "#FFF8F0",
+  "categories": ["business", "navigation", "productivity"],
+  "icons": [
+    { "src": "/shared/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/shared/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/shared/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/shared/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Görevler", "url": "/courier/?tab=tasks", "icons": [{ "src": "/shared/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Harita", "url": "/courier/?tab=map", "icons": [{ "src": "/shared/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

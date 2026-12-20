@@ -1,0 +1,133 @@
+/* SOFRA ortak tasarim temeli: renk degiskenleri, tipografi, toast, logo */
+:root {
+  --brand: #E8590C;
+  --brand-600: #D14E08;
+  --brand-700: #A93D05;
+  --brand-soft: #FFF0E5;
+  --brand-softer: #FFF7F0;
+  --green: #2B6B4F;
+  --green-600: #235A42;
+  --green-soft: #E7F2EC;
+  --cream: #FFF8F0;
+  --ink: #1F1B16;
+  --ink-2: #3D372F;
+  --muted: #8A7F73;
+  --muted-2: #A89E92;
+  --line: #EFE5D8;
+  --line-2: #F6EFE6;
+  --card: #FFFFFF;
+  --card-2: #FFFCF8;
+  --amber: #F5A524;
+  --amber-soft: #FFF5E0;
+  --red: #DC3B3B;
+  --red-soft: #FDECEC;
+  --blue: #3B82F6;
+  --blue-soft: #EAF2FE;
+  --violet: #7C5CFC;
+  --violet-soft: #F0ECFF;
+  --shadow-sm: 0 1px 2px rgba(31, 27, 22, .05), 0 2px 6px -2px rgba(31, 27, 22, .06);
+  --shadow: 0 1px 2px rgba(31, 27, 22, .04), 0 10px 28px -14px rgba(31, 27, 22, .22);
+  --shadow-lg: 0 2px 6px rgba(31, 27, 22, .05), 0 24px 60px -24px rgba(31, 27, 22, .32);
+  --radius-sm: 12px;
+  --radius: 18px;
+  --radius-lg: 24px;
+  --font: 'Inter', 'Segoe UI', 'Roboto', 'Noto Sans', 'Helvetica Neue', Arial, sans-serif;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-t: env(safe-area-inset-top, 0px);
+}
+
+:root[data-theme="dark"], .dark {
+  --brand: #FF7A2F;
+  --brand-600: #F2671B;
+  --brand-700: #FF9A5C;
+  --brand-soft: #3A2416;
+  --brand-softer: #2A1C13;
+  --green: #4CAF82;
+  --green-600: #3F9A70;
+  --green-soft: #16302A;
+  --cream: #14110F;
+  --ink: #F7F1EA;
+  --ink-2: #DCD3C8;
+  --muted: #A1968A;
+  --muted-2: #7E7468;
+  --line: #2F2822;
+  --line-2: #241F1A;
+  --card: #1E1A16;
+  --card-2: #241F1B;
+  --amber-soft: #3A2C12;
+  --red: #F06464;
+  --red-soft: #3A1D1D;
+  --blue: #6AA2FF;
+  --blue-soft: #182538;
+  --violet: #9B84FF;
+  --violet-soft: #221D3B;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .3);
+  --shadow: 0 10px 28px -14px rgba(0, 0, 0, .6);
+  --shadow-lg: 0 24px 60px -24px rgba(0, 0, 0, .7);
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--cream);
+  font-size: 16px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+button, input, select, textarea { font-family: inherit; font-size: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: inherit; }
+.ic { display: inline-block; vertical-align: middle; flex: none; }
+.sofra-logo { display: block; flex: none; }
+::selection { background: var(--brand); color: #fff; }
+
+/* Ince kaydirma cubuklari */
+* { scrollbar-width: thin; scrollbar-color: rgba(138, 127, 115, .35) transparent; }
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-thumb { background: rgba(138, 127, 115, .3); border-radius: 8px; }
+*::-webkit-scrollbar-track { background: transparent; }
+
+/* Toast */
+.sofra-toasts {
+  position: fixed; z-index: 9999; left: 50%; transform: translateX(-50%);
+  bottom: calc(28px + var(--safe-b)); display: flex; flex-direction: column; gap: 8px; align-items: center;
+  pointer-events: none; width: max-content; max-width: 92vw;
+}
+.sofra-toast {
+  display: flex; align-items: center; gap: 10px; padding: 12px 18px; border-radius: 14px;
+  background: #231E19; color: #FFF8F0; font-size: 14.5px; font-weight: 600; box-shadow: 0 18px 40px -12px rgba(0, 0, 0, .45);
+  opacity: 0; transform: translateY(14px) scale(.96); transition: opacity .3s var(--ease), transform .35s var(--ease-spring);
+  max-width: 92vw;
+}
+.sofra-toast.show { opacity: 1; transform: none; }
+.sofra-toast.success { background: #1E4D3A; }
+.sofra-toast.error { background: #8F2424; }
+.sofra-toast.warn { background: #8A5A10; }
+.sofra-toast .ic { color: #FFD9B8; }
+.sofra-toast.success .ic { color: #9BE8C4; }
+.sofra-toast.error .ic { color: #FFC0C0; }
+
+/* Yardimci animasyonlar */
+@keyframes sf-spin { to { transform: rotate(360deg); } }
+@keyframes sf-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+@keyframes sf-pop { 0% { transform: scale(.6); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+@keyframes sf-fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes sf-shimmer { 0% { background-position: -400px 0; } 100% { background-position: 400px 0; } }
+@keyframes sf-ring { 0% { box-shadow: 0 0 0 0 rgba(232, 89, 12, .45); } 100% { box-shadow: 0 0 0 14px rgba(232, 89, 12, 0); } }
+
+.spinner { width: 18px; height: 18px; border: 2.5px solid rgba(255, 255, 255, .35); border-top-color: #fff; border-radius: 50%; animation: sf-spin .7s linear infinite; display: inline-block; vertical-align: middle; }
+.spinner.dark { border-color: rgba(31, 27, 22, .15); border-top-color: var(--brand); }
+
+.skeleton {
+  background: linear-gradient(90deg, rgba(138, 127, 115, .1) 25%, rgba(138, 127, 115, .2) 37%, rgba(138, 127, 115, .1) 63%);
+  background-size: 800px 100%; animation: sf-shimmer 1.4s linear infinite; border-radius: 10px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
+}
